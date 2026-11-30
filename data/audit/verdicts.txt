@@ -1,77 +1,51 @@
-692ebe3d|fout|fruitdrank, geen aardbeien
-940463ae|fout|yoghurt met muesli, geen muesli
-0b0efa70|fout|Kasteeltjes 4 stuks past niet bij '750 g krieltjes'
-86471eae|fout|1 de Beste Chips paprika 250 g past niet bij '2 rode paprika'
-f584594d|fout|G'woon Amsterdamse uitjes 320 g past niet bij '1 bosje lente-uitjes'
-3383336b|fout|PLUS Jus met uitjes 5 pak 90 g past niet bij '1 bosje lente-uitjes'
-f68d47ef|fout|Tartaar Met Uitjes 150 gram past niet bij '1 bosje lente-uitjes'
-7be3f075|fout|Gebakken uitjes 280 g past niet bij '1 bosje lente-uitjes'
-e5f2a618|fout|Kasteeltjes 4 stuks past niet bij '150 g peultjes'
-fa2c3420|fout|PLUS Witte peper 60 g past niet bij '1 rode peper'
-3e0c8faa|fout|Zwarte peper 50 g past niet bij '1 rode peper'
-a575acb8|fout|1 de Beste Limonadesiroop sinaasappel 1 liter past niet bij '1 kg sinaasappel'
-89b43cb1|fout|Bacardi Limon 700 ml past niet bij '1 limoen'
-a68b5442|fout|PLUS Peren ijsjes 12 st past niet bij '2 peren'
-dc0e3b0c|fout|Peijnenburg Parelkandij 4 st past niet bij '4 kippendijen'
-8719a1d7|fout|Peijnenburg Ontbijtkoekrepen Parelkandij 162 g past niet bij '4 kippendijen'
-1c30ab72|fout|Peijnenburg Parelkandij 348 gram past niet bij '4 kippendijen'
-f4d28a8a|fout|Luxe ontbijtkoek parelkandij 465 g past niet bij '4 kippendijen'
-2b0e1326|fout|1 de Beste Bouillonblokjes kip 12 stuks 120 g past niet bij '1 hele kip'
-46e629e2|fout|Bouillonblokjes kip 120 g past niet bij '1 hele kip'
-0d566b77|fout|Rmb Spritsstukken 6 stuks past niet bij '2 biefstukken'
-c7db3887|fout|Appelflappen past niet bij '500 g runderlappen'
-c12918e8|fout|Vivera Speckjes 175 gram past niet bij '200 g spekjes'
-b9bbf1cd|fout|Garnalen-, serranoham- of kaaskroketjes 6 stuks. 240 g past niet bij '300 g garnalen'
-298f06f7|fout|Salade tonijn 300 g past niet bij '2 blikjes tonijn'
-d92beea3|fout|Stoofpotje varkensvlees 300 g past niet bij '300 g shoarmavlees'
-68afb4f5|fout|Vleeschmeesters Draadjesvlees 300 g past niet bij '300 g shoarmavlees'
-aa6641ef|fout|Pekelvlees 100 gram past niet bij '300 g shoarmavlees'
-6a459288|fout|Varkenstoofvlees 680 g past niet bij '300 g shoarmavlees'
-1eb036dc|fout|PLUS Boerentrots Kipstukjes 300 g past niet bij '200 g vegetarische kipstukjes'
-243aa4cb|fout|Daily Chef Pasta parmezaanse kaas en truffel 250 g past niet bij '100 g Parmezaanse kaas'
-c11f1e94|fout|Kaas Croissant stuk past niet bij '100 g Parmezaanse kaas'
-8c429e49|fout|Truffelsalami met Parmezaanse kaas 70 g past niet bij '100 g Parmezaanse kaas'
-f7bcd9ab|fout|PLUS Borek spinazie feta 1 st past niet bij '200 g feta'
-54e8373a|fout|Feta-avocadodip 110 gram past niet bij '200 g feta'
-4e5ac5ba|fout|PLUS Cheddar 125 g past niet bij '100 g blauwe kaas'
-9a268ae9|fout|Kaas Croissant stuk past niet bij '100 g blauwe kaas'
-ae1c2d5e|fout|Rozijnenbrood 500 gram past niet bij '1 volkorenbrood'
-17c1bd74|fout|Vetbollen 6 stuks stuk past niet bij '6 krentenbollen'
-480ae184|fout|1 de Beste Saucijzenbroodjes 4 stuks 280 g past niet bij '4 pitabroodjes'
-f1aa340f|fout|Wasa knäckebröd past niet bij '2 stokbroden'
-56d0cb2e|fout|PLUS Knackebrod Volkoren 375 g past niet bij '2 stokbroden'
-6350892a|fout|Wasa Knackebrod 240 gram past niet bij '2 stokbroden'
-a8549505|fout|Knäckebröd sesam inhoud: 25 stuks. 375 g past niet bij '2 stokbroden'
-ed346716|fout|Gran reserva of jamón serrano 80-100 g past niet bij '1 pot jam'
-0761b294|fout|Melkan Bifidusyoghurt muesli 530 g past niet bij '1 pak muesli'
-0fef5966|fout|Jos Poell Suikerschelpen 6 stuks past niet bij '1 pak tacoschelpen'
-8c41f52b|fout|Gehaktkruiden 10 gram past niet bij '1 zakje tacokruiden'
-db488fb5|fout|Italiaanse kruiden 18 g past niet bij '1 zakje tacokruiden'
-4ae64880|fout|Pangasiusfilet tuinkruiden 2 st. 300 g past niet bij '1 zakje nasikruiden'
-cee90517|fout|Gehaktkruiden 10 gram past niet bij '1 zakje nasikruiden'
-7cc3033c|fout|Italiaanse kruiden 18 g past niet bij '1 zakje nasikruiden'
-013f759b|fout|Honig Pasta past niet bij '1 pot rode currypasta'
-6152ff98|fout|Smaakt Rode Linzenpasta 200 gram past niet bij '1 pot rode currypasta'
-75380442|fout|Tandpasta 125 ml past niet bij '1 pot rode currypasta'
-f116b9b7|fout|Ovenfrikandellen inhoud: 5 stuks. 350 g past niet bij '150 g rijstvellen'
-a58d1b47|fout|DekaVers Kaasblokjes mosterd 100 g past niet bij '1 pot mosterd'
-e05a0727|fout|Saitaku Mayonaise wasabi 160 g past niet bij '1 pot mayonaise'
-af6a9f10|fout|Vismarine Ansjovis Olijfolie 46 gram past niet bij '1 fles olijfolie'
-a969a5a9|fout|Pescamar Atun tonijn zonnebloemolie 240 g past niet bij '1 fles zonnebloemolie'
-092bd893|fout|Vismarine Ansjovis Olijfolie 46 gram past niet bij '2 el olijfolie'
-1a26692a|fout|Zonnebloemolie 1 l past niet bij '1 el sesamolie'
-ceabca77|fout|Schoonmaakazijn 1 l past niet bij '1 fles azijn'
-c1bf4069|fout|G'woon Allesreinigerdoekjes bloemen 80 stuks past niet bij '1 kg bloem'
-128b1d4b|fout|G'woon Knoflookpoeder 48 gram past niet bij '1 zakje bakpoeder'
-42560189|fout|Hoogvliet Kaasblokjes komijn 100 g past niet bij '1 tl komijn'
-41d19fdb|fout|Kaasblokjes Belegen Komijn 100 gram past niet bij '1 tl komijn'
-1e415f35|fout|Creatinepoeder 300 g past niet bij '1 tl kerriepoeder'
-788f6f50|fout|Sokken 2-pack 2-pack past niet bij '1 tl chilivlokken'
-83050933|fout|G'woon Witte peperpoeder 50 g past niet bij '1 tl gemberpoeder'
-b46afa5b|fout|PLUS Kaneelpoeder 40 g past niet bij '1 tl gemberpoeder'
-77d83f54|fout|G'woon Knoflookpoeder 48 gram past niet bij '1 tl gemberpoeder'
-301cd810|fout|Chilipoeder 50 g past niet bij '1 tl gemberpoeder'
-38fd4538|fout|Rode Pepers 2 stuks past niet bij 'peper'
-ae9d0ce2|fout|Chilipoeder 50 g past niet bij '1 tl knoflookpoeder'
-7917725d|fout|Loda Gedemineraliseerd Water 1000 ml past niet bij '6 flessen water'
-3ead6ba5|fout|Vochtig toiletpapier 80 doekjes past niet bij '1 pak toiletpapier'
+8e612bf1|fout|pureersoep is geen zoete aardappel
+222b7992|fout|diepvriesfrietjes zijn geen verse zoete aardappel
+8b3c00fc|fout|ingelegde rauwkost-uitjes zijn geen ui
+14544f73|fout|Scrocchi knoflook is een snack, geen knoflook
+ca64f91b|fout|Pangalicious knoflookbrood is geen knoflook
+039929f4|fout|roerbakgarnalen zijn geen knoflook
+c830bd83|fout|olijven met knoflook zijn geen knoflook
+b1213833|fout|kant-en-klaar misogerecht is geen aubergine
+272aaa72|fout|zoetzure rauwkost in pot is geen verse komkommer
+88a4eeb5|fout|zoetzure rauwkost in pot is geen verse komkommer
+c02cbe4a|fout|gemberthee is geen verse gember
+b0b138de|fout|gemberthee is geen verse gember
+03de7626|fout|borrelbrood is geen peterselie
+8367952c|fout|Pangalicious brood is geen peterselie
+4223e15d|fout|ovenschotel is geen witlof
+598ff65b|fout|elektrolytendrank met appelsmaak is geen appel
+28c47eba|fout|handsinaasappels zijn geen appels
+b3b675df|fout|elektrolytendrank is geen sinaasappel
+83e9a5e3|fout|Taksi frisdrank is geen sinaasappel
+0c03b458|fout|kauwgom is geen aardbei
+9f7f6a07|fout|Wicky aardbeiendrank is geen aardbei
+e91c98d3|fout|Dubbelfrisss drank is geen druif
+e56e3ea8|fout|Lipton ijsthee is geen mango
+15188c63|fout|Vifit zuiveldrank is geen kiwi
+1a041733|fout|kipfilet-beleg bij verse kipfilet
+e67136d5|fout|versgesneden kipfilet-beleg bij verse kipfilet
+5e265e15|fout|vegetarisch kruimgehakt bij vleesgehakt
+e873e70e|fout|kipgehakt is niet uitwisselbaar met gewoon gehakt
+4656585b|fout|vegetarische spekjes bij spekjes
+db1896cb|fout|diepvriespizza salami is geen salami
+c6367ef3|fout|plantaardige filet americain is andere soort
+4bb58c60|fout|La Place slagroom voor 6,49 is taart/dessert, geen pak slagroom
+00de1b43|fout|aardbeienkwark is geen magere kwark naturel
+27cc24ba|fout|kokoskwark is geen magere kwark naturel
+de22698a|fout|Choco Crush is chocoladesnack, geen cornflakes
+a70c95b0|fout|Cillit Bang reinigingspasta is schoonmaakmiddel
+b8bca677|fout|kruidnotenpasta (smeersel) is geen pasta
+43b9c6f8|fout|maaltijdpakket is geen mie
+f82f6a4c|fout|verspakket is geen couscous
+6a50b817|fout|Knorr pastagerecht is geen pesto
+5c86c184|fout|Peijnenburg ontbijtkoek is geen suiker
+3857b683|fout|komijnekaas is geen komijn
+d6c10ae6|fout|chips peper & zout is geen zout
+b8d4b4cb|fout|chips peper & zout is geen peper
+b98687fc|fout|cayennepeper is geen gewone peper
+48b9d8eb|fout|mondwater is geen drinkwater
+45c27174|fout|aardappelproduct ham-kaas is geen plakjes ham
+1f6f8e3d|fout|babyvoeding is geen kidneybonen
+9c53400d|fout|babyvoeding is geen zwarte bonen
+b5d1233f|fout|babyvoeding is geen witte bonen
+cf98db8a|fout|sugokruiden zijn geen tacokruiden
