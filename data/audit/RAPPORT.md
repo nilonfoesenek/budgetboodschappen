@@ -1,13 +1,13 @@
 # Controlerapport Boodje
 
-Controle van **2026-12-14**. Gemaakt door `tools/audit.cjs` en `tools/audit_report.cjs`; maatstaf in `tools/AUDIT.md`.
+Controle van **2026-12-15**. Gemaakt door `tools/audit.cjs` en `tools/audit_report.cjs`; maatstaf in `tools/AUDIT.md`.
 
 ## Samenvatting
 
-- **366 fouten** in deze controle, waarvan **40 nieuw** (35 bij aanbiedingen, 5 bij productkeuzes).
-- Aanbiedingen: 437 getoond bij 246 controleregels, 76 fout (17%).
-- Productkeuzes: 2525 gekozen, 290 fout (11%); 181 keer niets gevonden.
-- Datacontrole aanbiedingen: 96 meldingen (85 bij aanbiedingen die nu in de app staan).
+- **355 fouten** in deze controle, waarvan **13 nieuw** (10 bij aanbiedingen, 3 bij productkeuzes).
+- Aanbiedingen: 381 getoond bij 246 controleregels, 62 fout (16%).
+- Productkeuzes: 2525 gekozen, 293 fout (12%); 181 keer niets gevonden.
+- Datacontrole aanbiedingen: 95 meldingen (86 bij aanbiedingen die nu in de app staan).
 
 - Vaste prijzen mogelijk verouderd bij: **ah, dekamarkt** (zie Versheid).
 
@@ -17,176 +17,136 @@ Folder = normale prijs die de folder noemt bij een aanbieding, vergeleken met de
 
 | winkel | bron vaste prijzen | vergeleken | wijkt af | laatste wijziging in database |
 |---|---|---:|---:|---|
-| ah ⚠️ | Checkjebon open data + prijsgeheugen: 2037 prijzen bijgewerkt, 0 toegevoegd (5505 bekend) | 681 | 46 (7%) | nooit sinds 2025-11-24 |
-| aldi | aldi.nl 2026-12-14 | 10 | 6 (60%) | 2026-12-14 |
-| dekamarkt ⚠️ | www.dekamarkt.nl 2026-12-14 | 308 | 100 (32%) | 2026-12-14 |
-| dirk | www.dirk.nl 2026-12-14 | 8 | 8 (100%) | 2026-12-14 |
-| hoogvliet | hoogvliet.nl 2026-12-14 | 406 | 99 (24%) | 2026-12-14 |
-| jumbo | Checkjebon open data | 696 | 108 (16%) | 2026-12-14 |
-| lidl | Checkjebon open data (via boodschaapje.nl) + prijsgeheugen: 16 prijzen bijgewerkt, 21 toegevoegd (67 bekend) | 1 | 1 (100%) | 2026-12-14 |
-| plus | plus.nl 2026-12-13 | 1113 | 97 (9%) | 2026-12-14 |
+| ah ⚠️ | Checkjebon open data + prijsgeheugen: 2051 prijzen bijgewerkt, 0 toegevoegd (5512 bekend) | 681 | 46 (7%) | nooit sinds 2025-11-24 |
+| aldi | aldi.nl 2026-12-16 | 10 | 6 (60%) | 2026-12-16 |
+| dekamarkt ⚠️ | www.dekamarkt.nl 2026-12-16 | 198 | 62 (31%) | 2026-12-16 |
+| dirk | www.dirk.nl 2026-12-16 | 4 | 4 (100%) | 2026-12-16 |
+| hoogvliet | hoogvliet.nl 2026-12-16 | 204 | 31 (15%) | 2026-12-16 |
+| jumbo | Checkjebon open data | 700 | 106 (15%) | 2026-12-14 |
+| lidl | Checkjebon open data (via boodschaapje.nl) + prijsgeheugen: 16 prijzen bijgewerkt, 21 toegevoegd (68 bekend) | 1 | 1 (100%) | 2026-12-14 |
+| plus | plus.nl 2026-12-15 | 543 | 50 (9%) | 2026-12-16 |
 | poiesz | Checkjebon open data | 0 | – | 2026-12-14 |
-| spar | Checkjebon open data | 1 | 1 (100%) | 2026-12-14 |
+| spar | Checkjebon open data | 3 | 3 (100%) | 2026-12-14 |
 | vomar | Checkjebon open data | 0 | – | 2026-12-09 |
 
 ## Per winkel
 
 | winkel | aanbiedingen getoond | fout | productkeuzes | fout |
 |---|---:|---:|---:|---:|
-| ah | 59 | 20 | 246 | 14 |
-| aldi | 20 | 2 | 230 | 27 |
-| dekamarkt | 63 | 8 | 245 | 19 |
-| dirk | 41 | 6 | 246 | 20 |
-| hoogvliet | 70 | 11 | 244 | 16 |
-| jumbo | 24 | 4 | 246 | 20 |
+| ah | 61 | 22 | 246 | 14 |
+| aldi | 34 | 4 | 230 | 27 |
+| dekamarkt | 51 | 7 | 245 | 19 |
+| dirk | 19 | 0 | 246 | 22 |
+| hoogvliet | 55 | 8 | 244 | 17 |
+| jumbo | 29 | 5 | 246 | 20 |
 | lidl | 34 | 4 | 243 | 13 |
-| plus | 83 | 18 | 245 | 14 |
-| poiesz | 14 | 2 | 184 | 72 |
-| spar | 9 | 0 | 245 | 19 |
+| plus | 48 | 9 | 245 | 14 |
+| poiesz | 15 | 2 | 184 | 72 |
+| spar | 15 | 0 | 245 | 19 |
 | vomar | 20 | 1 | 151 | 56 |
 
 ## Nieuwe fouten bij aanbiedingen
 
 | winkel | regel | aanbieding | reden |
 |---|---|---|---|
-| jumbo | 400 g spinazie | Garden Gourmet Vleesvervanger Spinazie Kaas 180 g (1+1 gratis, €2,00) | vleesvervanger spinazie kaas is geen spinazie |
-| dekamarkt | 1 bosje peterselie | Silvo Peterselie (1+1 gratis, €1,40) | gedroogde peterselie bij bosje verse peterselie |
-| hoogvliet | 2 zalmfilets | Gerookte Noorse zalmfilet (1+1 GRATIS, €2,25) | gerookte zalmfilet bij verse zalmfilets |
-| poiesz | 2 zalmfilets | Gerookte zalmfilet (1+1 GRATIS, €2,30) | gerookte zalmfilet bij verse zalmfilets |
-| plus | 1 wit brood | Koopmans Broodmix wit brood (1+1 gratis, €0,88) | broodmix is geen brood |
-| jumbo | 1 pot pesto | Jumbo's Gnocchi Pesto 400 g (1+1 gratis, €1,50) | gnocchi pesto is geen pot pesto |
-| dekamarkt | 1 bakje verse basilicum | Silvo Basilicum (1+1 gratis, €1,40) | gedroogde basilicum bij verse basilicum |
-| poiesz | 1 pak toiletpapier | Page vochtig toiletpapier (1+1 GRATIS, €1,09) | vochtig toiletpapier is geen toiletpapier |
-| plus | 1 kg suiker | Wicky Mango 0% suiker 6-pack (2 voor 2.99, €1,50) | Wicky mango drankje is geen suiker |
-| ah | 1 l appelsap | Appelsientje Sinaasappelsap (2 voor 3.99, €2,00) | sinaasappelsap is geen appelsap |
-| ah | 1 mango | Lipton Ice tea green mango zero (2 voor 4.99, €2,50) | ice tea mango is geen mango |
-| plus | 1 bosje koriander | Patak's Pappadums Knoflook & Koriander (2e halve prijs, €2,32) | pappadums zijn geen koriander |
-| jumbo | 500 g pasta | Jumbo's boterhampasta (25% KORTING, €2,02) | boterhampasta is broodbeleg, geen pasta |
-| plus | 1 tl kaneel | Verkade Nizza kaneel (2 voor 2.99, €1,50) | Nizza kaneel is een koek, geen kaneel |
-| ah | 1 tl komijn | AH Smeltkaas komijn 40+ plakken (10% korting, €2,33) | smeltkaas komijn is geen komijn |
-| hoogvliet | 3 teentjes knoflook | Feestelijk Monkey bread kaas knoflook (voor 2,49, €2,49) | monkey bread kaas knoflook is brood, geen knoflook |
-| plus | 4 tomaten | Heinz Tomaten gepeld (voor 0,99, €0,99) | gepelde tomaten uit blik bij verse tomaten |
-| lidl | 1 kg appels | Gourmandine aardappels (voor 1,99, €1,99) | aardappels zijn geen appels |
-| ah | 500 g aardbeien | Nestlé Pyjamapapje aardbei 6m+ (2e gratis, €2,55) | pyjamapapje aardbei is babyvoeding |
-| dekamarkt | 500 g aardbeien | Trifle Aardbei (voor 2,99, €2,99) | trifle aardbei is een toetje, geen aardbeien |
-| lidl | 500 g aardbeien | Hero Aardbeien ZERO (-40%, €1,79) | Hero aardbeien zero is jam, geen verse aardbeien |
-| ah | 1 granaatappel | Bolsius Maxi geurtheelichten granaatappel (2e gratis, €5,99) | geurtheelichten zijn non-food |
-| hoogvliet | 500 g kipfilet | Gegrilde kipfilet (voor 2,19, €2,19) | gegrilde kipfilet is vleeswaren, geen verse kipfilet |
-| lidl | 300 g garnalen | DELUXE Tempura garnalen (voor 4,49, €4,49) | tempura garnalen zijn een snack |
-| hoogvliet | 200 g geitenkaas | Daily Chef Quiche geitenkaas (voor 3,99, €3,99) | quiche geitenkaas is geen geitenkaas |
-| ah | 1 pot honing | AH Excellent girasoli geitenkaashoning (voor 3,19, €3,19) | girasoli geitenkaashoning is pasta, geen honing |
-| dekamarkt | 250 g noedels | Verspakket oosterse noedels (voor 5,49, €5,49) | verspakket is een maaltijdpakket, geen noedels |
-| hoogvliet | 1 tl komijn | Koggelandse kaas jong komijn plakken (voor 3,98, €3,98) | komijnekaas is geen komijn |
-| ah | 1 tl kaneel | Bolsius Maxi geurtheelichten appel kaneel (2e gratis, €5,99) | geurtheelichten zijn non-food |
-| dekamarkt | 1 l appelsap | Sinaasappelsap (voor 3,89, €3,89) | sinaasappelsap is geen appelsap |
-| lidl | 1 l appelsap | Valencia sinaasappelsap (voor 2,99, €2,99) | sinaasappelsap is geen appelsap |
-| plus | 1,5 l cola | Malibu Cola (voor 1,72, €1,72) | Malibu Cola is een alcoholische mix |
-| vomar | 6 flessen water | Sourcy Vitamin Water (voor 1,00, €1,00) | vitamin water is geen gewoon water |
-| hoogvliet | 1 pak toiletpapier | Edet vochtig toiletpapier (voor 1,19, €1,19) | vochtig toiletpapier is geen toiletpapier |
-| jumbo | 1 pak toiletpapier | Page Puur Vochtig Toiletpapier 38 Stuks (voor 0,99, €0,99) | vochtig toiletpapier is geen toiletpapier |
+| hoogvliet | 4 tomaten | Heinz Gepelde tomaten (voor 0,99, €0,99) | gepelde tomaten in blik bij verse tomaten |
+| dekamarkt | 1 pompoen | DekaVers Batard desem pompoen (voor 1,49, €1,49) | pompoenbrood is geen pompoen |
+| plus | 500 g aardbeien | Bonne Maman Aardbeien & frambozen (voor 2,92, €2,92) | Bonne Maman aardbeien & frambozen is jam, geen verse aardbeien |
+| plus | 500 g kipfilet | PLUS Gerookte scharrel kipfilet (voor 1,99, €1,99) | gerookte kipfilet is beleg, geen vers vlees |
+| ah | 500 g magere kwark | Campina Magere milde kwark kokos (2e gratis, €1,99) | kwark met kokossmaak bij gewone magere kwark |
+| dekamarkt | 1 pot pesto | DekaVers Kip pesto (voor 2,49, €2,49) | kip pesto is vlees, geen pot pesto |
+| jumbo | 1 blik mais | Baby Mais 150 g (voor 2,49, €2,49) | verse babymais bij blik mais |
+| ah | 1 kg suiker | AH Excellent Vormpjes poedersuiker (voor 1,49, €1,49) | poedersuikervormpjes zijn geen kristalsuiker |
+| ah | 1 pak poedersuiker | AH Excellent Vormpjes poedersuiker (voor 1,49, €1,49) | decoratievormpjes, geen pak poedersuiker |
+| hoogvliet | 1 tl komijn | Koggelandse kaas belegen komijn plakken (voor 2,78, €2,78) | komijnekaas is geen komijn |
 
 ## Nieuwe fouten bij productkeuzes
 
 | winkel | regel | gekozen | reden |
 |---|---|---|---|
-| lidl | 1 stukje gember | Gember gemalen €0,99 | gemalen gember bij een stukje verse gember |
-| jumbo | 500 g aardbeien | Jumbo Aardbei Waterijsjes 12 Stuks 12 x 50 g €1,69 | waterijsjes zijn geen aardbeien |
-| poiesz | 1 volkorenbrood | Noordertrots Cranberry suikerbrood 1 stuk €2,50 | cranberry suikerbrood is geen volkorenbrood |
-| poiesz | 1 blik tomatenblokjes | Ananasblokjes 400 gram €3,75 | ananasblokjes zijn geen tomatenblokjes |
-| poiesz | 1 pakje bouillonblokjes | Ananasblokjes 400 gram €3,75 | ananasblokjes zijn geen bouillonblokjes |
+| dirk | 1 kg zoete aardappel | 1 de Beste Friet zoete aardappel 600 g €2,75 | zoete-aardappelfriet bij verse zoete aardappel |
+| dirk | 2 citroenen | 1 de Beste Vruchtenthee citroen kop 20 zakjes 30 g €0,68 | citroenthee is geen citroen |
+| hoogvliet | 200 g amandelen | G'woon Amandel kerstkoeken 250 g €2,79 | amandelkerstkoeken zijn geen amandelen |
 
 ## Alle fouten in deze controle
 
-### Aanbiedingen (76)
+### Aanbiedingen (62)
 
 | winkel | regel | aanbieding | reden |
 |---|---|---|---|
 | ah | 1 ui | AH Rauwkost Amsterdamse ui (2 voor 4.00, €2,00) | ingelegde rauwkost-uitjes zijn geen ui |
-| plus | 1 ui | Knorr Cup a soup Franse ui (voor 1,00, €1,00) | cup-a-soup Franse ui is geen ui |
-| dirk | 3 teentjes knoflook | Baguette Knoblauch / Knoflook (voor 0,99, €0,99) | knoflookbaguette is geen knoflook |
 | hoogvliet | 3 teentjes knoflook | Feestelijk Monkey bread kaas knoflook (voor 2,49, €2,49) | monkey bread kaas knoflook is brood, geen knoflook |
 | ah | 500 g wortels | AH 75% Groentesmoothie wortel mango (3 voor 5.00, €1,67) | groentesmoothie is geen verse wortel |
-| dirk | 500 g wortels | Gourmet Gold hartig torentje kip en wortel (voor 0,49, €0,49) | kattenvoer (Gourmet Gold) bij wortels |
 | ah | 1 bos wortelen | AH 75% Groentesmoothie wortel mango (3 voor 5.00, €1,67) | groentesmoothie is geen bos wortelen |
-| dirk | 1 bos wortelen | Gourmet Gold hartig torentje kip en wortel (voor 0,49, €0,49) | kattenvoer (Gourmet Gold) bij wortelen |
 | ah | 1 broccoli | AH Slaverrijker broccoli/paprika (3 voor 6.00, €2,00) | slaverrijker (saladetopping) is geen verse broccoli |
 | jumbo | 400 g spinazie | Garden Gourmet Vleesvervanger Spinazie Kaas 180 g (1+1 gratis, €2,00) | vleesvervanger spinazie kaas is geen spinazie |
-| plus | 400 g spinazie | Vivera Filet spinazie & kaas (1+1 gratis, €1,88) | vega filet spinazie & kaas is geen spinazie |
 | ah | 1 courgette | AH Terra Pureersoep courgette (2 voor 7.00, €3,50) | pureersoep, geen courgette |
 | ah | 1 aubergine | AH Terra Uit eigen keuken miso aubergine (2 voor 12.00, €6,00) | kant-en-klaar misogerecht is geen aubergine |
 | ah | 1 komkommer | AH Rauwkost komkommer (2 voor 4.00, €2,00) | zoetzure rauwkost in pot is geen verse komkommer |
+| hoogvliet | 4 tomaten | Heinz Gepelde tomaten (voor 0,99, €0,99) | gepelde tomaten in blik bij verse tomaten |
 | plus | 4 tomaten | Heinz Tomaten gepeld (voor 0,99, €0,99) | gepelde tomaten uit blik bij verse tomaten |
-| hoogvliet | 1 venkel | Zonnatura 100% venkel (1 + 1 Gratis, €1,33) | venkelthee bij verse venkel |
+| dekamarkt | 1 pompoen | DekaVers Batard desem pompoen (voor 1,49, €1,49) | pompoenbrood is geen pompoen |
 | dekamarkt | 1 bosje peterselie | Silvo Peterselie (1+1 gratis, €1,40) | gedroogde peterselie bij bosje verse peterselie |
-| plus | 1 bosje peterselie | Silvo Peterselie (voor 1,30, €1,30) | gedroogde peterselie bij bosje verse peterselie |
 | plus | 1 bosje koriander | Patak's Pappadums Knoflook & Koriander (2e halve prijs, €2,32) | pappadums zijn geen koriander |
 | ah | 2 bieten | AH 75% Groentesmoothie rode biet aardbei (3 voor 5.00, €1,67) | groentesmoothie rode biet is geen biet |
 | lidl | 1 kg appels | Gourmandine aardappels (voor 1,99, €1,99) | aardappels zijn geen appels |
 | aldi | 1 kg appels | Handsinaasappels (17% KORTING, €2,39) | handsinaasappels zijn geen appels |
 | ah | 500 g aardbeien | Nestlé Pyjamapapje aardbei 6m+ (2e gratis, €2,55) | pyjamapapje aardbei is babyvoeding |
 | dekamarkt | 500 g aardbeien | Trifle Aardbei (voor 2,99, €2,99) | trifle aardbei is een toetje, geen aardbeien |
-| dirk | 500 g aardbeien | Optimel Aardbei (voor 0,89, €0,89) | Optimel aardbeidrank is geen aardbeien |
 | lidl | 500 g aardbeien | Hero Aardbeien ZERO (-40%, €1,79) | Hero aardbeien zero is jam, geen verse aardbeien |
-| plus | 500 g aardbeien | Redband Sprinkled foamies Aardbei (voor 1,99, €1,99) | snoep met aardbeismaak bij aardbeien |
+| plus | 500 g aardbeien | Bonne Maman Aardbeien & frambozen (voor 2,92, €2,92) | Bonne Maman aardbeien & frambozen is jam, geen verse aardbeien |
 | ah | 1 mango | Lipton Ice tea green mango zero (2 voor 4.99, €2,50) | ice tea mango is geen mango |
-| dekamarkt | 1 mango | Sisi No bubbles mango 0% (1+1 gratis, €1,32) | frisdrank met mangosmaak bij mango |
-| plus | 1 mango | Maaza Mango (voor 1,49, €1,49) | mangodrank bij verse mango |
 | ah | 1 granaatappel | Bolsius Maxi geurtheelichten granaatappel (2e gratis, €5,99) | geurtheelichten zijn non-food |
 | hoogvliet | 500 g kipfilet | Gegrilde kipfilet (voor 2,19, €2,19) | gegrilde kipfilet is vleeswaren, geen verse kipfilet |
+| plus | 500 g kipfilet | PLUS Gerookte scharrel kipfilet (voor 1,99, €1,99) | gerookte kipfilet is beleg, geen vers vlees |
 | plus | 500 g gehakt | PLUS Plantaardig gehakt (voor 2,24, €2,24) | plantaardig gehakt bij gehakt |
 | ah | 200 g spekjes | AH Terra Plantaardige spekjes (2e halve prijs, €1,42) | plantaardige spekjes bij spekjes |
 | plus | 200 g spekjes | PLUS Plantaardige spekjes (voor 1,27, €1,27) | plantaardige spekjes bij spekjes |
 | hoogvliet | 2 zalmfilets | Gerookte Noorse zalmfilet (1+1 GRATIS, €2,25) | gerookte zalmfilet bij verse zalmfilets |
 | poiesz | 2 zalmfilets | Gerookte zalmfilet (1+1 GRATIS, €2,30) | gerookte zalmfilet bij verse zalmfilets |
 | lidl | 300 g garnalen | DELUXE Tempura garnalen (voor 4,49, €4,49) | tempura garnalen zijn een snack |
-| plus | 1 l volle melk | Campina Langlekker halfvolle melk (1+1 gratis, €0,90) | halfvolle melk bij volle melk |
-| ah | 500 g magere kwark | Campina Magere milde kwark aardbei (2e gratis, €1,99) | aardbeienkwark is geen magere kwark naturel |
-| hoogvliet | 500 g magere kwark | Optimel Magere Kwark Aardbei (voor 2,31, €2,31) | aardbeienkwark bij magere kwark naturel |
-| hoogvliet | 200 g geitenkaas | Daily Chef Quiche geitenkaas (voor 3,99, €3,99) | quiche geitenkaas is geen geitenkaas |
+| ah | 500 g magere kwark | Campina Magere milde kwark kokos (2e gratis, €1,99) | kwark met kokossmaak bij gewone magere kwark |
+| hoogvliet | 500 g magere kwark | Optimel Magere Kwark Aardbei (voor 1,79, €1,79) | aardbeienkwark bij magere kwark naturel |
+| hoogvliet | 200 g geitenkaas | Daily Chef Quiche geitenkaas (voor 2,99, €2,99) | quiche geitenkaas is geen geitenkaas |
 | aldi | 200 g geitenkaas | Gourmet Geitenkaas met spek (voor 2,99, €2,99) | geitenkaas met spek is een hapje, geen geitenkaas |
-| plus | 1 wit brood | Koopmans Broodmix wit brood (1+1 gratis, €0,88) | broodmix is geen brood |
 | ah | 1 pot honing | AH Excellent girasoli geitenkaashoning (voor 3,19, €3,19) | girasoli geitenkaashoning is pasta, geen honing |
 | jumbo | 500 g pasta | Jumbo's boterhampasta (25% KORTING, €2,02) | boterhampasta is broodbeleg, geen pasta |
 | dekamarkt | 250 g noedels | Verspakket oosterse noedels (voor 5,49, €5,49) | verspakket is een maaltijdpakket, geen noedels |
 | ah | 200 g couscous | AH Slaverrijker couscous (3 voor 6.00, €2,00) | saladetopping, geen couscous |
+| dekamarkt | 1 pot pesto | DekaVers Kip pesto (voor 2,49, €2,49) | kip pesto is vlees, geen pot pesto |
 | jumbo | 1 pot pesto | Jumbo's Gnocchi Pesto 400 g (1+1 gratis, €1,50) | gnocchi pesto is geen pot pesto |
+| jumbo | 1 blik mais | Baby Mais 150 g (voor 2,49, €2,49) | verse babymais bij blik mais |
 | ah | 1 pot mosterd | Knorr Cup-a-soup mosterd (2e gratis, €2,15) | cup-a-soup, geen mosterd |
-| hoogvliet | 1 pot mosterd | Knorr Cup a soup mosterd (1 + 1 Gratis, €1,02) | cup-a-soup, geen mosterd |
-| plus | 1 pot mosterd | Unox Cup-a-soup mosterd (voor 1,00, €1,00) | cup-a-soup mosterd bij mosterd |
-| hoogvliet | 1 kg suiker | Alpro Mild & Creamy Zonder Suikers (voor 1,99, €1,99) | Alpro zonder suikers bij suiker |
+| ah | 1 kg suiker | AH Excellent Vormpjes poedersuiker (voor 1,49, €1,49) | poedersuikervormpjes zijn geen kristalsuiker |
 | plus | 1 kg suiker | Wicky Mango 0% suiker 6-pack (2 voor 2.99, €1,50) | Wicky mango drankje is geen suiker |
+| aldi | 1 kg suiker | Home Sweet Home Poedersuiker (voor 0,94, €0,94) | poedersuiker is geen kristalsuiker |
+| ah | 1 pak poedersuiker | AH Excellent Vormpjes poedersuiker (voor 1,49, €1,49) | decoratievormpjes, geen pak poedersuiker |
 | ah | 1 tl komijn | AH Smeltkaas komijn 40+ plakken (10% korting, €2,33) | smeltkaas komijn is geen komijn |
-| dekamarkt | 1 tl komijn | Beemster Komijn kaas 48+ plakken (1+1 gratis, €1,62) | komijnekaas bij komijn (specerij) |
-| hoogvliet | 1 tl komijn | Koggelandse kaas jong komijn plakken (voor 3,98, €3,98) | komijnekaas is geen komijn |
+| hoogvliet | 1 tl komijn | Koggelandse kaas belegen komijn plakken (voor 2,78, €2,78) | komijnekaas is geen komijn |
 | ah | 1 tl kaneel | Bolsius Maxi geurtheelichten appel kaneel (2e gratis, €5,99) | geurtheelichten zijn non-food |
 | plus | 1 tl kaneel | Verkade Nizza kaneel (2 voor 2.99, €1,50) | Nizza kaneel is een koek, geen kaneel |
 | ah | 1 tl oregano | AH Verse pureersoep tomaat oregano (2 voor 7.00, €3,50) | soep, geen oregano |
 | dekamarkt | 1 bakje verse basilicum | Silvo Basilicum (1+1 gratis, €1,40) | gedroogde basilicum bij verse basilicum |
-| plus | 1 bakje verse basilicum | Silvo Basilicum (voor 1,40, €1,40) | gedroogde basilicum bij bakje verse basilicum |
-| plus | zout | PLUS Pangasiusblokjes zout en peper (voor 2,99, €2,99) | pangasiusblokjes bij zout |
 | ah | 1 l appelsap | Appelsientje Sinaasappelsap (2 voor 3.99, €2,00) | sinaasappelsap is geen appelsap |
 | dekamarkt | 1 l appelsap | Sinaasappelsap (voor 3,89, €3,89) | sinaasappelsap is geen appelsap |
 | lidl | 1 l appelsap | Valencia sinaasappelsap (voor 2,99, €2,99) | sinaasappelsap is geen appelsap |
-| dirk | 1,5 l cola | Coca-Cola Light (voor 1,79, €1,79) | cola light bij cola |
+| aldi | 1 l appelsap | Rio d'Oro Vers sinaasappelsap (50% korting € 3,00, €2,89) | sinaasappelsap is geen appelsap |
 | plus | 1,5 l cola | Malibu Cola (voor 1,72, €1,72) | Malibu Cola is een alcoholische mix |
-| dirk | 6 flessen water | Vitamin water (voor 0,99, €0,99) | vitaminewater bij flessen water |
-| hoogvliet | 6 flessen water | Sourcy Vitaminwater mango (voor 1,79, €1,79) | vitaminewater bij flessen water |
 | vomar | 6 flessen water | Sourcy Vitamin Water (voor 1,00, €1,00) | vitamin water is geen gewoon water |
-| dekamarkt | 1 pak koffie | Nescafé Oploskoffie 3-in-1 10 st (1+1 gratis, €1,43) | 3-in-1 koffiemix bij pak koffie |
 | hoogvliet | 1 pak toiletpapier | Edet vochtig toiletpapier (voor 1,19, €1,19) | vochtig toiletpapier is geen toiletpapier |
 | jumbo | 1 pak toiletpapier | Page Puur Vochtig Toiletpapier 38 Stuks (voor 0,99, €0,99) | vochtig toiletpapier is geen toiletpapier |
-| plus | 1 pak toiletpapier | Page Vochtig toiletpapier puur 38 st (1+1 gratis, €1,15) | vochtig toiletpapier bij toiletpapier |
 | poiesz | 1 pak toiletpapier | Page vochtig toiletpapier (1+1 GRATIS, €1,09) | vochtig toiletpapier is geen toiletpapier |
 
-### Productkeuzes (290)
+### Productkeuzes (293)
 
 | winkel | regel | gekozen | reden |
 |---|---|---|---|
+| dirk | 1 kg zoete aardappel | 1 de Beste Friet zoete aardappel 600 g €2,75 | zoete-aardappelfriet bij verse zoete aardappel |
 | jumbo | 1 ui | Jumbo Jus Ui 18 g 18 g €0,39 | Jumbo Jus Ui 18 g 18 g past niet bij '1 ui' |
 | poiesz | 1 bloemkool | Verspakket ovenschotel bloemkool 1040 gram €5,50 | Verspakket ovenschotel bloemkool 1040 gram past niet bij '1 bloemkool' |
 | ah | 2 rode paprika | AH Gegrilde rode paprika 295 g €2,25 | AH Gegrilde rode paprika 295 g past niet bij '2 rode paprika' |
 | dekamarkt | 2 rode paprika | Paolo Rode paprika geroosterd 450 g €3,89 | Paolo Rode paprika geroosterd 450 g past niet bij '2 rode paprika' |
-| dirk | 2 rode paprika | 1 de Beste Chips paprika 250 g €0,45 | 1 de Beste Chips paprika 250 g past niet bij '2 rode paprika' |
+| dirk | 2 rode paprika | 1 de Beste Chips paprika 250 g €0,59 | 1 de Beste Chips paprika 250 g past niet bij '2 rode paprika' |
 | plus | 2 rode paprika | PLUS Geroosterde rode paprika 295 g €2,25 | PLUS Geroosterde rode paprika 295 g past niet bij '2 rode paprika' |
 | spar | 2 rode paprika | Baktat gegrilde rode paprika 650 gram €3,99 | Baktat gegrilde rode paprika 650 gram past niet bij '2 rode paprika' |
 | vomar | 2 rode paprika | Epixs ribbelchips paprika €1,59 | Epixs ribbelchips paprika past niet bij '2 rode paprika' |
@@ -209,7 +169,7 @@ Folder = normale prijs die de folder noemt bij een aanbieding, vergeleken met de
 | poiesz | 1 bosje lente-uitjes | g'woon Amsterdamse Uitjes 370 milliliter €0,81 | g'woon Amsterdamse Uitjes 370 milliliter past niet bij '1 bosje lente-uitjes' |
 | spar | 1 bosje lente-uitjes | g'woon Amsterdamse uitjes 320 gram €0,95 | g'woon Amsterdamse uitjes 320 gram past niet bij '1 bosje lente-uitjes' |
 | vomar | 1 bosje lente-uitjes | Maggi jus met uitjes 21,4gr 21.4gr €0,79 | Maggi jus met uitjes 21,4gr 21.4gr past niet bij '1 bosje lente-uitjes' |
-| aldi | 1 bosje lente-uitjes | Gebakken uitjes 280 g €2,78 | Gebakken uitjes 280 g past niet bij '1 bosje lente-uitjes' |
+| aldi | 1 bosje lente-uitjes | Gebakken uitjes 280 g €2,89 | Gebakken uitjes 280 g past niet bij '1 bosje lente-uitjes' |
 | dekamarkt | 150 g peultjes | Krieltjes 500 g €0,99 | Krieltjes 500 g past niet bij '150 g peultjes' |
 | dirk | 150 g peultjes | 1 de Beste Krieltjes 500 g €0,99 | 1 de Beste Krieltjes 500 g past niet bij '150 g peultjes' |
 | hoogvliet | 150 g peultjes | Krieltjes 500 g €1,09 | Krieltjes 500 gram past niet bij '150 g peultjes' |
@@ -234,6 +194,7 @@ Folder = normale prijs die de folder noemt bij een aanbieding, vergeleken met de
 | jumbo | 1 kg sinaasappel | 1FRUIT Sinaasappel 200ml 200 ml €0,99 | 1FRUIT Sinaasappel 200ml 200 ml past niet bij '1 kg sinaasappel' |
 | lidl | 1 kg sinaasappel | Sinaasappel 2L 2 l €2,59 | Sinaasappel 2L 2 l past niet bij '1 kg sinaasappel' |
 | poiesz | 1 kg sinaasappel | Appelsientje Fruitdrink Sinaasappel 1 liter €2,59 | Appelsientje Fruitdrink Sinaasappel 1 liter past niet bij '1 kg sinaasappel' |
+| dirk | 2 citroenen | 1 de Beste Vruchtenthee citroen kop 20 zakjes 30 g €0,68 | citroenthee is geen citroen |
 | vomar | 2 citroenen | G'woon allesreiniger citroen €0,69 | G'woon allesreiniger citroen past niet bij '2 citroenen' |
 | plus | 1 limoen | Bacardi Limón 700 ml €18,99 | Bacardi Limón 700 ml past niet bij '1 limoen' |
 | poiesz | 1 limoen | Optimel Drinkyoghurt limoen 0% vet 1000 milliliter €2,19 | Optimel Drinkyoghurt limoen 0% vet 1000 milliliter past niet bij '1 limoen' |
@@ -350,7 +311,7 @@ Folder = normale prijs die de folder noemt bij een aanbieding, vergeleken met de
 | dirk | 2 stokbroden | 1 de Beste Knäckebröd sesam 375 g €1,15 | 1 de Beste Knäckebröd sesam 375 g past niet bij '2 stokbroden' |
 | hoogvliet | 2 stokbroden | Wasa knäckebröd €1,98 | Wasa knäckebröd past niet bij '2 stokbroden' |
 | jumbo | 2 stokbroden | Jumbo Knäckebröd Sesam 5 x 5 Stuks 375 g €1,19 | Jumbo Knäckebröd Sesam 5 x 5 Stuks 375 g past niet bij '2 stokbroden' |
-| plus | 2 stokbroden | PLUS Knackebrod Volkoren 375 g €1,19 | PLUS Knackebrod Volkoren 375 g past niet bij '2 stokbroden' |
+| plus | 2 stokbroden | PLUS Knackebrod Volkoren 375 g €1,15 | PLUS Knackebrod Volkoren 375 g past niet bij '2 stokbroden' |
 | spar | 2 stokbroden | Fjord Knackerbrod Volkoren 250 gram €1,19 | Fjord Knackerbrod Volkoren 250 gram past niet bij '2 stokbroden' |
 | aldi | 2 stokbroden | Knäckebröd sesam inhoud: 25 stuks. 375 g €1,15 | Knäckebröd sesam inhoud: 25 stuks. 375 g past niet bij '2 stokbroden' |
 | aldi | 1 pot jam | Gran reserva of jamón serrano 80-100 g €2,49 | Gran reserva of jamón serrano 80-100 g past niet bij '1 pot jam' |
@@ -425,6 +386,7 @@ Folder = normale prijs die de folder noemt bij een aanbieding, vergeleken met de
 | poiesz | 200 g cashewnoten | Epixs borrelnoten crunch 275 gram €1,99 | borrelnoten bij cashewnoten |
 | vomar | 200 g cashewnoten | Noten vruchtenwijn 750ml 750ml €2,89 | Noten vruchtenwijn 750ml 750ml past niet bij '200 g cashewnoten' |
 | vomar | 100 g pijnboompitten | Bio+ zonnebloempitten 500gr 500gr €2,99 | Bio+ zonnebloempitten 500gr 500gr past niet bij '100 g pijnboompitten' |
+| hoogvliet | 200 g amandelen | G'woon Amandel kerstkoeken 250 g €2,79 | amandelkerstkoeken zijn geen amandelen |
 | jumbo | 1 zak rozijnen | Jumbo - Rozijnen Krentenbollen - 6 Stuks €1,49 | Jumbo - Rozijnen Krentenbollen - 6 Stuks past niet bij '1 zak rozijnen' |
 | poiesz | 1 zak rozijnen | g'woon Koekrepen Rozijn 390 gram €1,42 | g'woon Koekrepen Rozijn 390 gram past niet bij '1 zak rozijnen' |
 | vomar | 1 zak rozijnen | G'woon koekreep rozijn €1,20 | G'woon koekreep rozijn past niet bij '1 zak rozijnen' |
@@ -444,7 +406,7 @@ Folder = normale prijs die de folder noemt bij een aanbieding, vergeleken met de
 | spar | 1 tl kaneel | Hak Appelmoes Kaneel 355 gram €2,75 | Hak Appelmoes Kaneel 355 gram past niet bij '1 tl kaneel' |
 | poiesz | 1 tl Italiaanse kruiden | Krieltjes met groene kruiden 450 gram €2,50 | Krieltjes met groene kruiden 450 gram past niet bij '1 tl Italiaanse kruiden' |
 | vomar | 1 tl Italiaanse kruiden | G'woon koekreep kruidkoek €1,24 | G'woon koekreep kruidkoek past niet bij '1 tl Italiaanse kruiden' |
-| aldi | 1 tl chilivlokken | 5-in-1 wc-blokken 2-pack 2-pack €0,98 | wc-blokken bij chilivlokken |
+| aldi | 1 tl chilivlokken | 5-in-1 wc-blokken 2-pack 2-pack €1,19 | wc-blokken bij chilivlokken |
 | dekamarkt | 1 tl gemberpoeder | Mentholpoeder 75 g €3,95 | Mentholpoeder 75 g past niet bij '1 tl gemberpoeder' |
 | dirk | 1 tl gemberpoeder | 1 de Beste Kaneelpoeder 40 g €0,55 | 1 de Beste Kaneelpoeder 40 g past niet bij '1 tl gemberpoeder' |
 | hoogvliet | 1 tl gemberpoeder | G'woon Witte peperpoeder 50 g €0,89 | G'woon Witte peperpoeder 50 g past niet bij '1 tl gemberpoeder' |
@@ -475,73 +437,73 @@ Folder = normale prijs die de folder noemt bij een aanbieding, vergeleken met de
 
 ## Datacontrole aanbiedingen
 
-- geen prijs en geen korting: 24
-- dubbel met andere prijs: 72
+- geen prijs en geen korting: 26
+- dubbel met andere prijs: 69
 
 | winkel | aanbieding | actie | geldig | melding |
 |---|---|---|---|---|
-| ah | Alle Campina vla literpakken en kwark 500 gram | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Calvé en Hellmann's sauzen | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Illy | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle 0.0 Grolsch, Amstel, Bavaria en Warsteiner* | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Knorr wereldgerechten, Cup-a-Soup, Good snacks en maaltijdjmixen | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Robijn, Ariel en Lenor | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Loving Blends en Elvive | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle AH Zaanlander 48+ in plakken van de versafdeling | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Lurpak | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Pepsi, 7UP, Rivella en Sisi 1.5 literflessen | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Tempo | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Samyang | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Starbucks ijskoffie gekoeld | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Oral-B tandpasta en Aquafresh | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle A-merk geurkaarsen, -stokjes en -theelichtjes | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Ambi Pur toiletblokken en Glorix | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Perfect Fit en Sheba maaltijdzakjes | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Edet en Page toiletpapier 16 en 24 rollen | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle A-merk handzeep | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Heks'nkaas 200 gram | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle innocent 80-330 ml | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | AH Vastkokende aardappelen | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle AH Roerbakgroenten | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
-| ah | Alle Nestlé pap | 2e gratis | 2026-12-14 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Calvé en Hellmann's sauzen | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Campina vla literpakken en kwark 500 gram | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Lurpak | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle AH Zaanlander 48+ in plakken van de versafdeling | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Knorr wereldgerechten, Cup-a-Soup, Good snacks en maaltijdjmixen | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Illy | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Loving Blends en Elvive | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Robijn, Ariel en Lenor | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle 0.0 Grolsch, Amstel, Bavaria en Warsteiner* | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Pepsi, 7UP, Rivella en Sisi 1.5 literflessen | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Samyang | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | AH Vastkokende aardappelen | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Oral-B tandpasta en Aquafresh | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle AH Roerbakgroenten | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Tempo | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Perfect Fit en Sheba maaltijdzakjes | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Starbucks ijskoffie gekoeld | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Ambi Pur toiletblokken en Glorix | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Edet en Page toiletpapier 16 en 24 rollen | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Café Royal | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle A-merk geurkaarsen, -stokjes en -theelichtjes | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Heks'nkaas 200 gram | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Dreft vaatwascapsules en handafwas | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle A-merk handzeep | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle innocent 80-330 ml | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
+| ah | Alle Nestlé pap | 2e gratis | 2026-12-16 t/m 2026-12-20 | geen prijs en geen korting |
 | ah | Biodermal Dag- & nachtcrème | 1+1 gratis €20,00 (was €39,99) | 2026-12-21 t/m 2026-12-27 | dubbel met andere prijs |
-| ah | Dreft Platinum plus vaatwastabletten original | 2e gratis €18,99 | 2026-12-14 t/m 2026-12-20 | dubbel met andere prijs |
+| ah | Dreft Platinum plus vaatwastabletten original | 2e gratis €18,99 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
 | ah | Supradyn Complex forte bruis multivitamine | 1+1 gratis €5,39 (was €10,79) | 2026-12-21 t/m 2026-12-27 | dubbel met andere prijs |
-| ah | Brouwerij 't IJ IJwit 4-pack | 25% korting €8,84 (was €11,79) | 2026-12-14 t/m 2026-12-20 | dubbel met andere prijs |
-| ah | AH Biologisch Flespompoen | 30% korting €2,09 (was €2,99) | 2026-12-14 t/m 2026-12-20 | dubbel met andere prijs |
-| ah | Grolsch Cal 6-pack | 25% korting €3,74 (was €4,99) | 2026-12-14 t/m 2026-12-20 | dubbel met andere prijs |
-| ah | Ariel 4in1 pods+ black wasmiddelcapsules | 2e gratis €15,99 | 2026-12-14 t/m 2026-12-20 | dubbel met andere prijs |
+| ah | Brouwerij 't IJ IJwit 4-pack | 25% korting €8,84 (was €11,79) | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| ah | AH Biologisch Flespompoen | 30% korting €2,09 (was €2,99) | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| ah | Grolsch Cal 6-pack | 25% korting €3,74 (was €4,99) | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| ah | Ariel 4in1 pods+ black wasmiddelcapsules | 2e gratis €15,99 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
 | ah | Jacob Hooy Essentiele olie lavendel | 1+1 gratis €7,50 (was €14,99) | 2026-12-21 t/m 2026-12-27 | dubbel met andere prijs |
+| jumbo | Gourmetmini's & Pizzarette Toppings | 5 VOOR 10.00 €2,00 (was €10,00) | 2026-12-25 t/m 2026-12-31 | dubbel met andere prijs |
 | jumbo | Jumbo's cheesecake | voor 8,99 €8,99 | 2026-12-25 t/m 2026-12-31 | dubbel met andere prijs |
 | jumbo | Gourmetmini's & Pizzarette Toppings | voor 10,00 €10,00 | 2026-12-25 t/m 2026-12-31 | dubbel met andere prijs |
 | jumbo | Jumbo's Fruity Chai Noël | voor 3,99 €3,99 | 2026-12-25 t/m 2026-12-31 | dubbel met andere prijs |
 | jumbo | Trio Groenten | voor 10,00 €10,00 | 2026-12-25 t/m 2026-12-31 | dubbel met andere prijs |
-| jumbo | Jumbo Wokgroenten Thais 400 g | 1+1 gratis €1,50 (was €2,99) | 2026-12-14 t/m 2026-12-20 | dubbel met andere prijs |
+| jumbo | Jumbo Wokgroenten Thais 400 g | 1+1 gratis €1,50 (was €2,99) | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
 | jumbo | Jumbo Mix voor Kruidenboter Truffel & Parmezaansmaak | voor 2,49 €2,49 | 2026-12-25 t/m 2026-12-31 | dubbel met andere prijs |
 | jumbo | Lenor Geurbooster 240g | 1+1 gratis €6,00 (was €11,99) | 2026-12-28 t/m 2027-01-03 | dubbel met andere prijs |
+| aldi | Gourmet Fuet | voor 4,99 €4,99 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
 | aldi | La Capelude Grande Réserve | voor 6,99 €6,99 | 2026-12-25 t/m 2026-12-31 | dubbel met andere prijs |
-| aldi | Dubbel Drank Vruchtensap | voor 2,50 €2,50 | 2026-12-14 t/m 2026-12-20 | dubbel met andere prijs |
-| dirk | Kerstkaart | voor 0,99 €0,99 | 2026-12-14 t/m 2026-12-15 | dubbel met andere prijs |
+| aldi | Dubbel Drank Vruchtensap | voor 2,50 €2,50 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| aldi | El Mojón Tempranillo Garnacha | 50% korting € 3,00 €6,49 (was €12,98) | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
 | dirk | Voordeel 4 daagse | voor 1,89 €1,89 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
+| dirk | Kookpan | voor 9,99 €9,99 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
 | dirk | Kookpan | voor 8,99 €8,99 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
-| plus | Bacardi Coca Cola | voor 2,02 €2,02 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
-| plus | Oral-B MTB Pro Clean 40M | voor 2,80 €2,80 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
-| plus | Affligem Dubbel 0.0% | voor 0,99 €0,99 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
-| plus | Heineken Premium pilsener bier blik | voor 0,88 €0,88 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
-| plus | Calvé Pindakaas stukjes pinda | voor 2,59 €2,59 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
-| plus | Hertog Jan Grand prestige bier | voor 8,24 €8,24 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
-| plus | Hertog Jan Karakter bier | voor 1,21 €1,21 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
-| plus | Hertog Jan Arcener tripel bier | voor 8,24 €8,24 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
-| plus | Andrélon Shampoo Extra Glans | voor 7,85 €7,85 | 2026-12-14 t/m 2026-12-15 | dubbel met andere prijs |
-| plus | Brugse Zot Blond | voor 6,97 €6,97 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
-| plus | PLUS Boerentrots Runderstooflappen | voor 17,96 €17,96 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
-| plus | Jopen Mooie Nel | voor 8,06 €8,06 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
-| plus | XXL Nutrition Whey delicious salted caramel | voor 13,99 €13,99 | 2026-12-14 t/m 2026-12-15 | dubbel met andere prijs |
-| plus | XXL Nutrition Creatine Monohydraat | voor 6,29 €6,29 | 2026-12-14 t/m 2026-12-15 | dubbel met andere prijs |
-| plus | Andrélon Shampoo Oil & Care | voor 3,45 €3,45 | 2026-12-14 t/m 2026-12-15 | dubbel met andere prijs |
-| plus | PLUS Boerentrots Runderstooflappen | voor 12,57 €12,57 | 2026-12-16 t/m 2026-12-22 | dubbel met andere prijs |
+| plus | Nutella Hazelnootpasta | voor 3,57 €3,57 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| plus | Heineken Premium pilsener bier blik | voor 1,15 €1,15 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| plus | Bacardi Coca Cola | voor 2,02 €2,02 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| plus | Oral-B MTB Pro Clean 40M | voor 1,70 €1,70 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| plus | Affligem Dubbel 0.0% | voor 0,99 €0,99 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| plus | Calvé Pindakaas stukjes pinda | voor 2,59 €2,59 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| plus | Hertog Jan Grand prestige bier | 50% korting € 3,00 €8,24 (was €16,48) | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| plus | Hertog Jan Karakter bier | voor 1,21 €1,21 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| plus | Hertog Jan Arcener tripel bier | voor 8,24 €8,24 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| plus | Brugse Zot Blond | voor 6,97 €6,97 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
+| plus | PLUS Boerentrots Runderstooflappen | voor 17,96 €17,96 | 2026-12-16 t/m 2026-12-20 | dubbel met andere prijs |
 
-… en nog 36.
+… en nog 35.
 
 ## Verloop
 
@@ -553,3 +515,4 @@ Folder = normale prijs die de folder noemt bij een aanbieding, vergeleken met de
 | 2026-12-06 | 423 | 64 | 2619 | 255 | 44 |
 | 2026-12-08 | 319 | 54 | 2523 | 288 | 22 |
 | 2026-12-14 | 437 | 76 | 2525 | 290 | 40 |
+| 2026-12-15 | 381 | 62 | 2525 | 293 | 13 |
