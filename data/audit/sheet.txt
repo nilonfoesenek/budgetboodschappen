@@ -1,63 +1,208 @@
-# Te beoordelen gevallen, controle 2026-12-15. Maatstaf: tools/AUDIT.md.
+# Te beoordelen gevallen, controle 2026-12-20. Maatstaf: tools/AUDIT.md.
 # Schrijf de FOUTE gevallen naar data/audit/verdicts.txt als: id|fout|korte reden. Niet genoemd = goed.
-# 53 aanbiedingen en 3 productkeuzes.
+# 198 aanbiedingen en 3 productkeuzes.
 
 ## AANBIEDINGEN
-fbdc4a3f | AANB | plus | regel: 1 kg zoete aardappel | aanbieding: Aviko Zoete Aardappel Blokjes | 2 voor 3.99 €2,00 (was €3,29) | 2026-12-16 t/m 2026-12-20 | gewone keuze: PLUS zoete aardappel 500 gram €1,65
-17dc905a | AANB | jumbo | regel: 1 courgette | aanbieding: Baby Courgette 150 g | voor 2,49 €2,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Courgette €0,75
-43922187 | AANB | ah | regel: 4 tomaten | aanbieding: AH Excellent Glashanger tomaten | voor 3,99 €3,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Tomaten 500 g €1,55
-3a14c730 | AANB | dekamarkt | regel: 4 tomaten | aanbieding: Amorena tomaten | voor 2,99 €2,99 | 2026-12-20 t/m 2026-12-26 | gewone keuze: Cherry tomaten 250 g €0,92
-eafc4a9f | AANB | hoogvliet | regel: 4 tomaten | aanbieding: Heinz Gepelde tomaten | voor 0,99 €0,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Cherry tomaten 250 g €0,99
-03597a30 | AANB | jumbo | regel: 2 prei | aanbieding: Baby Prei 150 g | voor 2,49 €2,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Prei €0,59
-21ea3400 | AANB | jumbo | regel: 1 venkel | aanbieding: Baby Venkel 150 g | voor 2,49 €2,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Venkel €1,29
-f89bc2ac | AANB | dekamarkt | regel: 1 pompoen | aanbieding: DekaVers Batard desem pompoen | voor 1,49 €1,49 | 2026-12-18 t/m 2026-12-24 | gewone keuze: Pompoen 400 g €3,49
-8ef5d2f5 | AANB | plus | regel: 500 g aardbeien | aanbieding: Bonne Maman Aardbeien & frambozen | voor 2,92 €2,92 | 2026-12-16 t/m 2026-12-20 | gewone keuze: PLUS Donut Aardbei 1 st €0,79
-aa82e61e | AANB | spar | regel: 125 g blauwe bessen | aanbieding: blauwe bessen | voor 3,99 €3,99 | 2026-12-17 t/m 2026-12-23 | gewone keuze: bessen blauw 300 gram €5,49
-2c5a1024 | AANB | spar | regel: 1 mango | aanbieding: eetrijpe mango | 33% korting €2,99 (was €4,46) | 2026-12-17 t/m 2026-12-23 | gewone keuze: mango 1 stuks €2,29
-194626c2 | AANB | jumbo | regel: 1 granaatappel | aanbieding: Jumbo Granaatappel | voor 1,49 €1,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Granaatappel €1,79
-bb80b6ca | AANB | dekamarkt | regel: 1 meloen | aanbieding: Galia meloen | voor 2,89 €2,89 | 2026-12-18 t/m 2026-12-24 | gewone keuze: Cantaloupe meloen stuk €2,19
-1b0e8cc1 | AANB | spar | regel: 1 meloen | aanbieding: galia meloen | 41% korting €1,99 (was €3,37) | 2026-12-17 t/m 2026-12-23 | gewone keuze: galia meloen 1 stuks €3,39
-f20857c7 | AANB | plus | regel: 500 g kipfilet | aanbieding: PLUS Gerookte scharrel kipfilet | voor 1,99 €1,99 | 2026-12-16 t/m 2026-12-20 | gewone keuze: PLUS Kipfilet 100 g €2,50
-53a7bf19 | AANB | dekamarkt | regel: 500 g varkenshaas | aanbieding: Deka's keuken varkenshaas | voor 5,99 €5,99 | 2026-12-20 t/m 2026-12-26 | gewone keuze: DekaVers Varkenshaas lang 285 g €4,70
-b5fd57a5 | AANB | dirk | regel: 300 g garnalen | aanbieding: Butterfly garnalen | 50% korting € 3,00 €2,99 (was €5,98) | 2026-12-16 t/m 2026-12-22 | gewone keuze: Hollandse garnalen 100 g €6,49
-fb0590da | AANB | ah | regel: 500 g magere kwark | aanbieding: Campina Magere milde kwark kokos | 2e gratis €1,99 | 2026-12-16 t/m 2026-12-20 | gewone keuze: AH Magere kwark 500 g €1,49
-c4a3c0cd | AANB | spar | regel: 250 g roomboter | aanbieding: Lurpak smeerbare roomboter gezouten en ongezouten | 1+1 gratis | 2026-12-17 t/m 2026-12-23 | gewone keuze: Zuivelmeester roomboter ongezouten 250 gram €1,25
-4e708f5b | AANB | dirk | regel: 400 g jong belegen kaas | aanbieding: Beemster Jong belegen kaas 48+ plakken | voor 1,69 €1,69 | 2026-12-16 t/m 2026-12-19 | gewone keuze: 1 de Beste Jong belegen 48+ plakken 400 g €3,69
-111eb0ff | AANB | dirk | regel: 1 pakje plakken kaas | aanbieding: Beemster Jonge kaas 48+ plakken | voor 1,69 €1,69 | 2026-12-16 t/m 2026-12-19 | gewone keuze: 1 de Beste Belegen 30+ plakken 190 g €2,19
-1039ed18 | AANB | hoogvliet | regel: 1 pakje plakken kaas | aanbieding: Koggelandse kaas oud plakken | voor 2,78 €2,78 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Melkan Cheddar plakken 10 st €1,29
-f2f86c4e | AANB | dekamarkt | regel: 1 pot jam | aanbieding: Bonne Maman Jam aardbeien & frambozen | voor 2,49 €2,49 | 2026-12-18 t/m 2026-12-24 | gewone keuze: Roosvicee Rozenbottel jam 340 g €2,19
-e2c48111 | AANB | hoogvliet | regel: 1 pot jam | aanbieding: Alle Hero jam | 50% korting € 3,00 €1,99 (was €3,98) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Hero jam €3,59
-57723786 | AANB | plus | regel: 500 g havermout | aanbieding: Quaker Havermout | 2e halve prijs €1,39 (was €1,85) | 2026-12-16 t/m 2026-12-20 | gewone keuze: PLUS Havermout 500 g €0,75
-8f2a72bb | AANB | plus | regel: 1 pak crackers | aanbieding: Lu Mini Crackers Naturel | voor 1,79 €1,79 | 2026-12-16 t/m 2026-12-20 | gewone keuze: PLUS Luchtige Crackers 250 g €1,19
-60a43ec1 | AANB | dirk | regel: 400 g basmatirijst | aanbieding: Lassie Basmatirijst | voor 0,89 €0,89 | 2026-12-16 t/m 2026-12-19 | gewone keuze: 1 de Beste Basmatirijst 400 g €1,28
-f82f605a | AANB | dirk | regel: 1 kg zilvervliesrijst | aanbieding: Lassie Zilvervliesrijst | voor 0,89 €0,89 | 2026-12-16 t/m 2026-12-19 | gewone keuze: 1 de Beste Zilvervliesrijst 1 kg €0,88
-69cbeffc | AANB | dirk | regel: 500 g rijst | aanbieding: Lassie Zilvervliesrijst | voor 0,89 €0,89 | 2026-12-16 t/m 2026-12-19 | gewone keuze: 1 de Beste Snelkookrijst 1 kg €0,58
-05152d1a | AANB | dirk | regel: 300 g risottorijst | aanbieding: Lassie Risottorijst | voor 0,89 €0,89 | 2026-12-16 t/m 2026-12-19 | gewone keuze: Lassie Risottorijst 400 g €2,25
-26670d64 | AANB | dekamarkt | regel: 1 pot pesto | aanbieding: DekaVers Kip pesto | voor 2,49 €2,49 | 2026-12-18 t/m 2026-12-24 | gewone keuze: Bio+ Pesto groen 140 g €1,69
-05d7df6a | AANB | jumbo | regel: 1 blik mais | aanbieding: Baby Mais 150 g | voor 2,49 €2,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Hak Mais 190 g 190 g €1,29
-8976f8f5 | AANB | hoogvliet | regel: 1 fles olijfolie | aanbieding: Alle La Española Olijfolie | 1+1 GRATIS €1,90 (was €3,79) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Carbonell olijfolie €14,72
-6a24bf07 | AANB | hoogvliet | regel: 2 el olijfolie | aanbieding: Alle La Española Olijfolie | 1+1 GRATIS €1,90 (was €3,79) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Carbonell olijfolie €14,72
-8b6c32bc | AANB | ah | regel: 1 kg suiker | aanbieding: AH Excellent Vormpjes poedersuiker | voor 1,49 €1,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Kristalsuiker 1 kg €0,95
-007a7358 | AANB | ah | regel: 1 pak poedersuiker | aanbieding: AH Excellent Vormpjes poedersuiker | voor 1,49 €1,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Van Gilse Poedersuiker 250 g €1,05
-9f3286ec | AANB | hoogvliet | regel: 1 tl komijn | aanbieding: Koggelandse kaas belegen komijn plakken | voor 2,78 €2,78 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Hoogvliet Kaasblokjes komijn 100 g €2,29
-1d40681f | AANB | dekamarkt | regel: zout | aanbieding: Drogheria Himalaya zout | 1+1 gratis €1,79 (was €3,59) | 2026-12-18 t/m 2026-12-24 | gewone keuze: Jozo Tafelzout 125 g €0,58
-7fc92238 | AANB | dekamarkt | regel: peper | aanbieding: Drogheria Zwarte peper | 1+1 gratis €1,79 (was €3,59) | 2026-12-18 t/m 2026-12-24 | gewone keuze: G'woon Peper wit 60 g €0,88
-d66dd29b | AANB | dirk | regel: 1,5 l cola | aanbieding: Coca-Cola Regular 20x25 cl | voor 7,80 €7,80 | 2026-12-16 t/m 2026-12-19 | gewone keuze: 1 de Beste Cola 1.5 liter €0,69
-16bb7e0e | AANB | hoogvliet | regel: 1,5 l cola | aanbieding: Coca-Cola Regular | voor 8,94 €8,94 | 2026-12-21 t/m 2026-12-27 | gewone keuze: G'woon Cola €0,69
-737d7fa4 | AANB | spar | regel: 1,5 l cola | aanbieding: Coca-Cola | 50% korting € 3,00 €3,99 (was €7,98) | 2026-12-17 t/m 2026-12-23 | gewone keuze: g'woon cola 330 milliliter €0,47
-015ba94b | AANB | dekamarkt | regel: 1 pak koffie | aanbieding: Café Intención koffie | 25% KORTING €4,94 (was €6,59) | 2026-12-16 t/m 2026-12-21 | gewone keuze: Van Nelle Filterkoffie 500 g €10,39
-ae4e7479 | AANB | dirk | regel: 1 pak koffie | aanbieding: Nescafé Gold oploskoffie | voor 6,49 €6,49 | 2026-12-16 t/m 2026-12-22 | gewone keuze: 1 de Beste Filterkoffie roodmerk 250 g €3,29
-a3de5273 | AANB | hoogvliet | regel: 1 pak koffie | aanbieding: Douwe Egberts Decafe filterkoffie | voor 7,29 €7,29 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Koffie- of theeglas €2,99
-ebce164a | AANB | dirk | regel: 500 g koffiebonen | aanbieding: L'OR of Douwe Egberts Excellent koffiebonen | voor 8,49 €8,49 | 2026-12-16 t/m 2026-12-22 | gewone keuze: 1 de Beste Koffiebonen rood 1 kg €9,89
-f39640c7 | AANB | hoogvliet | regel: 500 g koffiebonen | aanbieding: Douwe Egberts Excellent koffiebonen | voor 9,99 €9,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Lazarro koffiebonen €13,99
-188c9b0b | AANB | dekamarkt | regel: 1 pak thee | aanbieding: Pickwick Spijsvertering kruiden thee | voor 1,29 €1,29 | 2026-12-18 t/m 2026-12-24 | gewone keuze: Earl grey thee 75 g €2,99
-261fdc96 | AANB | hoogvliet | regel: 1 pak thee | aanbieding: Alle Lipton thee | voor 1,99 €1,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Lipton thee €3,08
-7ff88bd3 | AANB | poiesz | regel: 1 pak thee | aanbieding: Alle thee | 2e halve prijs | 2026-12-16 t/m 2026-12-19 | gewone keuze: Altijd Handig thee led licht 1 stuk €1,25
-7857e0d8 | AANB | plus | regel: 1 pak toiletpapier | aanbieding: NALYS Soft hybride toiletpapier | voor 9,58 €9,58 | 2026-12-16 t/m 2026-12-20 | gewone keuze: PLUS Toiletpapier 3-laags 8 rollen 8 st €2,39
-1e6c2736 | AANB | spar | regel: 1 pak toiletpapier | aanbieding: SPAR toiletpapier | voor 9,99 €9,99 | 2026-12-17 t/m 2026-12-23 | gewone keuze: g'woon toiletpapier 4 stuks €2,45
-edf23d01 | AANB | plus | regel: 1 tube tandpasta | aanbieding: Parodontax Tandpasta original | 3 voor 9.99 €3,33 (was €5,69) | 2026-12-16 t/m 2026-12-20 | gewone keuze: Sensodyne Freshmint tandpasta duo 2 st €8,59
+266a60d6 | AANB | dekamarkt | regel: 750 g krieltjes | aanbieding: Potato Love Krieltjes groene kruiden | voor 2,49 €2,49 | 2026-12-22 t/m 2026-12-28 | gewone keuze: Krieltjes 500 g €0,99
+96c81007 | AANB | plus | regel: 750 g krieltjes | aanbieding: PLUS Rode krieltjes | voor 0,99 €0,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Krieltjes 500 g €1,09
+3cd066b6 | AANB | poiesz | regel: 750 g krieltjes | aanbieding: Ovenschaal krieltjes met kruiden | voor 1,50 €1,50 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Aardappel krieltjes 500 gram €1,00
+3171d065 | AANB | hoogvliet | regel: 1 kg zoete aardappel | aanbieding: Zoete aardappelen | voor 1,39 €1,39 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Hoogvliet Zoete aardappel 1 st €1,65
+86d6544d | AANB | dirk | regel: 2 uien | aanbieding: 1 de Beste Rode uien | voor 0,99 €0,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Uien 1 kg €0,89
+65c14613 | AANB | plus | regel: 2 uien | aanbieding: PLUS Uien gesneden | voor 0,99 €0,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Uien Geel 1000 g €0,99
+75e35fda | AANB | plus | regel: 3 teentjes knoflook | aanbieding: Maretti Bruschette Knoflook | 2 voor 2.99 €1,50 (was €2,29) | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Knoflook 3 st €1,79
+75b1b2e3 | AANB | vomar | regel: 3 teentjes knoflook | aanbieding: Solo Knoflook | voor 1,99 €1,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Solo knoflook 250 gram 250 gr €2,49
+3ded6c37 | AANB | aldi | regel: 1 broccoli | aanbieding: Broccoli | voor 0,99 €0,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Broccoli 500 g €0,99
+c671802e | AANB | ah | regel: 1 bloemkool | aanbieding: AH Mini bloemkool | 3 voor 4.00 €1,33 (was €1,69) | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Bloemkool stuk €1,69
+b481fd13 | AANB | jumbo | regel: 1 bloemkool | aanbieding: Jumbo Bloemkool | voor 1,79 €1,79 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Jumbo Bloemkool €1,79
+fff22a00 | AANB | jumbo | regel: 4 tomaten | aanbieding: Mutti Gepelde Tomaten 400g | 2e halve prijs €1,49 (was €1,99) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Tomaten 500g €1,99
+19d7fe12 | AANB | plus | regel: 4 tomaten | aanbieding: La Molisana Gepelde tomaten | 1+1 gratis €0,94 (was €1,89) | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Trostomaten 500 gram €1,49
+88861893 | AANB | jumbo | regel: 1 zak rucola | aanbieding: Jonge Bladsla & Rucola | 2 VOOR 1.99 €0,99 (was €1,99) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Rucola 150 g 150 gram €1,79
+d5b4d9e5 | AANB | dirk | regel: 250 g champignons | aanbieding: Gesneden champignons | voor 1,29 €1,29 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Champignons 250 g €1,05
+472a6555 | AANB | plus | regel: 250 g champignons | aanbieding: PLUS Kastanjechampignons gesneden | voor 0,99 €0,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Neutraal Champignons wit 250 g €1,19
+8759fa16 | AANB | plus | regel: 250 g kastanjechampignons | aanbieding: PLUS Kastanjechampignons gesneden | voor 0,99 €0,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Neutraal Kastanjechampignons 250 g €1,95
+12cbef95 | AANB | ah | regel: 1 pompoen | aanbieding: AH Liefde & Passie Desem pompoen | 1+1 gratis €1,65 (was €3,29) | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Biologisch Pompoen 4m+ 125 g €0,89
+1cc16c7e | AANB | poiesz | regel: 1 pompoen | aanbieding: Oranje- of flespompoen | voor 2,50 €2,50 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Oranje pompoen 1 stuk €3,59
+e83a72c9 | AANB | plus | regel: 1 stukje gember | aanbieding: Biologisch PLUS Gember biologisch | 1+1 gratis €1,09 (was €2,19) | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Gember los 150 gram €1,79
+dd32dd4d | AANB | hoogvliet | regel: 1 avocado | aanbieding: Avocado | 46% KORTING €3,99 (was €7,39) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Avocado 1 st €1,35
+d9720618 | AANB | jumbo | regel: 1 avocado | aanbieding: Avocado's | 2 VOOR 1.99 €0,99 (was €1,99) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Avocado €1,39
+20d10020 | AANB | lidl | regel: 1 kg appels | aanbieding: Pers-sinaasappels | voor 1,89 €1,89 | 2026-12-21 t/m 2026-12-27 | gewone keuze: K H S appel €1,79
+90e06382 | AANB | vomar | regel: 1 kg appels | aanbieding: Gevulde Aardappels | voor 3,99 €3,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Kanzi appelen 1 kg. 1 kg €2,49
+7701a571 | AANB | ah | regel: 1 kg sinaasappel | aanbieding: AH Excellent gedroogde schijfjes Aardbei, citroen of sinaasappel | 50% korting € 3,00 €2,49 (was €4,98) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Wicky Sinaasappel 1.5 l €1,89
+3c838674 | AANB | hoogvliet | regel: 1 kg sinaasappel | aanbieding: Pers-sinaasappelen | voor 2,39 €2,39 | 2026-12-21 t/m 2026-12-27 | gewone keuze: 1Fruit Sinaasappel 200 ml €0,99
+18b04a2c | AANB | lidl | regel: 1 kg sinaasappel | aanbieding: Pers-sinaasappels | voor 1,89 €1,89 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Sinaasappel 2L 2 l €2,59
+28b54597 | AANB | ah | regel: 500 g aardbeien | aanbieding: Verkade Kids&Co Prinses Aardbei | 2 voor 3.99 €2,00 (was €2,39) | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Nederlandse aardbeien 250 g €3,29
+60d00ff6 | AANB | ah | regel: 125 g blauwe bessen | aanbieding: AH Blauwe bessen | voor 4,49 €4,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Blauwe bessen 150 g €3,19
+271e0260 | AANB | poiesz | regel: 125 g blauwe bessen | aanbieding: Frambozen of blauwe bessen | voor 2,50 €2,50 | 2026-12-21 t/m 2026-12-26
+8c694214 | AANB | dekamarkt | regel: 500 g druiven | aanbieding: Pitloze witte druiven | voor 2,29 €2,29 | 2026-12-22 t/m 2026-12-28 | gewone keuze: Pitloze witte druiven 500 g €2,65
+e8f26a38 | AANB | jumbo | regel: 500 g druiven | aanbieding: Jumbo Autumn Crisp Druiven 400g | voor 1,99 €1,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Pitloze Druiven Wit 500 g 500 g €2,65
+31498aa4 | AANB | ah | regel: 1 mango | aanbieding: AH Roomkaasbal mango-perzik | 2+1 gratis €1,99 (was €2,99) | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Mango stuk €1,99
+8e5e945f | AANB | dekamarkt | regel: 1 mango | aanbieding: Sapperij Bio appel-mango | voor 2,79 €2,79 | 2026-12-22 t/m 2026-12-28 | gewone keuze: Mango stuk €1,89
+7c53540c | AANB | hoogvliet | regel: 1 mango | aanbieding: Mango | 46% KORTING €3,99 (was €7,39) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Mango €3,39
+661ca80c | AANB | jumbo | regel: 1 mango | aanbieding: Jumbo Mango 190 g | 25% korting €2,16 (was €2,88) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Mango €1,99
+e0cff2c6 | AANB | plus | regel: 1 mango | aanbieding: Eat Me Mango | voor 2,99 €2,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Mango 1 st €1,99
+36b351be | AANB | vomar | regel: 1 mango | aanbieding: Extra Grote Eetrijpe Mango | voor 3,00 €3,00 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Mango ready to eat €2,19
+6e2b5ba5 | AANB | vomar | regel: 1 ananas | aanbieding: Ananas | voor 1,79 €1,79 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Ananas €1,99
+2fa0eb56 | AANB | lidl | regel: 1 kiwi | aanbieding: Zespri Kiwi gold of kiwi groen | -38% €0,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Kiwi 92.5 g €0,59
+9ccc7c9e | AANB | plus | regel: 1 kiwi | aanbieding: Healthy People Boosting golden kiwi | voor 2,49 €2,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Kiwi Green 1000 g €4,99
+c31b2840 | AANB | ah | regel: 2 peren | aanbieding: AH Gieser Wildeman stoofperen Los | voor 1,99 €1,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Fruitbox peren doos €5,99
+466443c2 | AANB | dekamarkt | regel: 2 peren | aanbieding: Hollandse Gieser wildman stoofperen | voor 0,99 €0,99 | 2026-12-22 t/m 2026-12-28 | gewone keuze: Hollandse Conference peren 1 kg (ca. 5 stuks) €1,99
+5e77de20 | AANB | dirk | regel: 2 peren | aanbieding: Hollandse Gieser Wildeman stoofperen | voor 1,49 €1,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Hollandse Conference peren 1 kg (ca. 5 stuks) €1,89
+3726fde9 | AANB | jumbo | regel: 2 peren | aanbieding: Gieser Wildeman stoofperen | voor 1,49 €1,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Conference Peren 1 kg €1,89
+8a0a8d01 | AANB | lidl | regel: 2 peren | aanbieding: Gieser Wildeman stoofperen | voor 2,49 €2,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Conference peren 1 kg €1,79
+3dce951a | AANB | poiesz | regel: 2 peren | aanbieding: Gieser Wildeman stoofperen | voor 2,50 €2,50 | 2026-12-21 t/m 2026-12-26 | gewone keuze: g'woon Peren Fruitijsjes 600 gram €1,58
+4d917b21 | AANB | ah | regel: 1 granaatappel | aanbieding: AH Granaatappel | 25% korting €1,34 (was €1,79) | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Granaatappel stuk €1,79
+d6ebfef8 | AANB | plus | regel: 1 granaatappel | aanbieding: Neutraal Granaatappel | 1+1 gratis €0,90 (was €1,79) | 2026-12-21 t/m 2026-12-26 | gewone keuze: Eat Me Granaatappel 1 st €1,79
+b8a768f5 | AANB | aldi | regel: 1 granaatappel | aanbieding: Vijgen of granaatappel | voor 0,59 €0,59 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Granaatappel stuk €0,99
+a8ba4803 | AANB | dirk | regel: 1 meloen | aanbieding: Galja meloen | voor 1,49 €1,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Galia meloen stuk €1,99
+14bea581 | AANB | lidl | regel: 1 meloen | aanbieding: Galia of Cantaloupe meloen | -25% €1,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Meloen Cantaloupe 780 g €1,49
+81896913 | AANB | poiesz | regel: 1 meloen | aanbieding: Galia meloen | voor 2,00 €2,00 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Ananas-Meloen-Mangosap 500 milliliter €2,79
+9388d831 | AANB | dirk | regel: 500 g kipfilet | aanbieding: Roasted kipfilet | voor 1,99 €1,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Vleeschmeesters Kipfilet 180 g €2,96
+f89e35c3 | AANB | plus | regel: 500 g kipfilet | aanbieding: PLUS Scharrel-kipfilet | voor 2,49 €2,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Kipfilet 100 g €2,50
+afae35a5 | AANB | vomar | regel: 500 g kipfilet | aanbieding: Slagers Ambacht Versgesneden Ovenbakken Kipfilet | voor 2,29 €2,29 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Slagers filet americain uien €2,99
+c7acb055 | AANB | plus | regel: 400 g kipdijfilet | aanbieding: Biologisch PLUS Kipdijfilet 2 stuks | voor 4,75 €4,75 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Wahid Kipdijfilet 400 g €5,69
+9e416c58 | AANB | jumbo | regel: 300 g kipreepjes | aanbieding: Gemarineerde Kipreepjes | voor 10,00 €10,00 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Jumbo Gekookte Kipreepjes 2 x 100 g 2 x 100 g €3,99
+40456a3a | AANB | lidl | regel: 500 g half-om-half gehakt | aanbieding: Half-om-half gehakt | voor 3,99 €3,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Gehakt half-om-half €3,49
+fb679bdb | AANB | ah | regel: 500 g gehakt | aanbieding: AH Excellent wagyu-gehakt | 50% korting €3,49 (was €6,98) | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Rundergehakt 500 g €6,49
+281c03ea | AANB | aldi | regel: 500 g gehakt | aanbieding: Gemengd gehakt | -14% €5,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Rundergehakt 500 g €5,39
+c6ce7e24 | AANB | dirk | regel: 4 hamburgers | aanbieding: Van 't Huijs Mini hamburgers 10 st | voor 3,49 €3,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Hamburgers 12 stuks 840 g €2,35
+90ef0061 | AANB | hoogvliet | regel: 4 hamburgers | aanbieding: Hoogvliet Classic hamburgers | voor 3,79 €3,79 | 2026-12-25 t/m 2026-12-31 | gewone keuze: G'woon Hamburgers 4 st €1,55
+00f63be8 | AANB | jumbo | regel: 4 hamburgers | aanbieding: Mini broodje hamburger | 2+1 gratis €4,66 (was €6,99) | 2026-12-25 t/m 2026-12-31 | gewone keuze: Jumbo Hamburgers 4 Stuks 280 g €1,55
+25b9fed8 | AANB | plus | regel: 500 g varkenshaas | aanbieding: PLUS Culinaire varkenshaas | voor 3,49 €3,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Varkenshaas kort 500 gram €6,76
+e81efa81 | AANB | poiesz | regel: 500 g varkenshaas | aanbieding: Noordertrots varkenshaas | voor 6,50 €6,50 | 2026-12-21 t/m 2026-12-26
+5713a7e0 | AANB | vomar | regel: 500 g varkenshaas | aanbieding: Ovenschotel Varkenshaas | voor 6,99 €6,99 | 2026-12-21 t/m 2026-12-26
+34b568ac | AANB | aldi | regel: 500 g varkenshaas | aanbieding: Varkenshaas | voor 5,79 €5,79 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Varkenshaas ca. 500 g €6,00
+9054ab43 | AANB | plus | regel: 150 g ontbijtspek | aanbieding: PLUS Ontbijtspek | voor 2,19 €2,19 | 2026-12-26 t/m 2027-01-01 | gewone keuze: PLUS Ontbijtspek 200 g €2,09
+571f70c1 | AANB | hoogvliet | regel: 1 rookworst | aanbieding: Hoogvliet Kiprookworst kip | voor 3,79 €3,79 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Unox rookworst €5,39
+5b462a8e | AANB | aldi | regel: 1 rookworst | aanbieding: Unox Gelderse rookworst | voor 3,37 €3,37 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Magere rookworst 275 g €1,99
+d9887591 | AANB | ah | regel: 200 g gerookte zalm | aanbieding: Excellent gerookte zalm | voor 1.199,00 €1,19 | 2026-12-25 t/m 2026-12-31 | gewone keuze: AH Gerookte zalm 200 g €7,99
+d03e71bc | AANB | dirk | regel: 200 g gerookte zalm | aanbieding: 1 de Beste Gerookte zalm | voor 0,99 €0,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Gerookte zalm 150 g €2,99
+c8691f45 | AANB | lidl | regel: 200 g gerookte zalm | aanbieding: DELUXE Warm gerookte zalm | voor 8,49 €8,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Gerookte zalm €9,99
+e182f000 | AANB | dirk | regel: 300 g garnalen | aanbieding: Hollandse garnalen | voor 3,49 €3,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Garnalen hapjes 200 g €3,49
+0aa9175b | AANB | jumbo | regel: 300 g garnalen | aanbieding: Hollandse garnalen | 1+1 GRATIS €3,50 (was €6,99) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Garnalen 225 g 225 g €5,19
+46ba3fdf | AANB | poiesz | regel: 300 g garnalen | aanbieding: Hollandse garnalen | 1+1 GRATIS €3,50 (was €6,99) | 2026-12-21 t/m 2026-12-26 | gewone keuze: Yum Yum Instant Noedels Garnalen 60 gram €0,68
+ae207e93 | AANB | vomar | regel: 300 g garnalen | aanbieding: Super Choice Wok of Easy Peel Garnalen | voor 6,99 €6,99 | 2026-12-21 t/m 2026-12-26
+d39b7fae | AANB | aldi | regel: 300 g garnalen | aanbieding: Gourmet Hollandse garnalen | voor 3,99 €3,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Garnalen-, serranoham- of kaaskroketjes 6 stuks. 240 g €3,49
+010de34b | AANB | ah | regel: 100 g salami | aanbieding: AH Excellent Hongaarse salami | 25% korting €2,24 (was €2,99) | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Salami 150 g €1,89
+0a79441f | AANB | dekamarkt | regel: 100 g salami | aanbieding: Wagner Piccolinis salami, 9 stuks | voor 1,99 €1,99 | 2026-12-22 t/m 2026-12-28 | gewone keuze: DekaVers Salami 125 g €1,89
+fe932d5a | AANB | ah | regel: 100 g filet americain | aanbieding: Alle AH Filet Americain | voor 2,49 €2,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Filet americain 150 g €2,69
+22e0b2b8 | AANB | hoogvliet | regel: 100 g filet americain | aanbieding: Hoogvliet Filet americain mager | voor 2,39 €2,39 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Luiten Filet americain 150 g €1,95
+c9d8cf17 | AANB | plus | regel: 100 g filet americain | aanbieding: Feestelijk PLUS DIY Filet Americain | voor 7,99 €7,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Filet americain 150 g €3,19
+7111c5e2 | AANB | ah | regel: 250 ml slagroom | aanbieding: AH Slagroom | voor 1,75 €1,75 | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Slagroom 250 ml €1,35
+2d171dc2 | AANB | dirk | regel: 250 ml slagroom | aanbieding: Melkunie slagroom | voor 1,49 €1,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Slagroom schnitt 500 g €3,99
+ebd98db6 | AANB | plus | regel: 250 ml slagroom | aanbieding: PLUS Slagroom | voor 1,49 €1,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Slagroom 250 ml €1,49
+a017bb52 | AANB | ah | regel: 500 g Griekse yoghurt | aanbieding: Alle Campina Griekse yoghurt 1 kilo | voor 2,75 €2,75 | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Yoghurt Griekse stijl 600 g €2,29
+469f7520 | AANB | jumbo | regel: 250 g roomboter | aanbieding: Président Roomboter Gezouten 200 g | 25% korting €2,61 (was €3,48) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Roomboter Ongezouten 250 g 250 g €0,99
+bea872ed | AANB | plus | regel: 250 g roomboter | aanbieding: Campina Verse roomboter gezouten | 1+1 gratis €1,70 (was €3,39) | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Roomboter abrikozenhoef 1 st €0,89
+c7621630 | AANB | lidl | regel: 6 eieren | aanbieding: Witte eieren | voor 4,49 €4,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Gekookte eieren 30st €2,29
+cddd9dc6 | AANB | plus | regel: 6 eieren | aanbieding: PLUS Scharreleieren S/M | voor 1,99 €1,99 | 2026-12-26 t/m 2027-01-01 | gewone keuze: Biologisch PLUS Eieren 6 st €2,79
+5ef4ee40 | AANB | aldi | regel: 6 eieren | aanbieding: Scharreleieren | voor 4,39 €4,39 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Eieren 6 stuks €2,49
+e0159815 | AANB | lidl | regel: 10 eieren | aanbieding: Witte eieren | voor 4,49 €4,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Gekookte eieren 30st €2,29
+04c72f3f | AANB | plus | regel: 10 eieren | aanbieding: PLUS Scharreleieren S/M | voor 1,99 €1,99 | 2026-12-26 t/m 2027-01-01 | gewone keuze: Biologisch PLUS Eieren 10 st €4,59
+a6affa10 | AANB | aldi | regel: 10 eieren | aanbieding: Scharreleieren | voor 4,39 €4,39 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Eieren 6 stuks €2,49
+0c43e1d3 | AANB | hoogvliet | regel: 400 g jong belegen kaas | aanbieding: Hoogvliet kaas jong belegen blokjes | voor 2,49 €2,49 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Zuivelmeester Jong belegen plakken 400 g €3,75
+88f235e3 | AANB | vomar | regel: 400 g jong belegen kaas | aanbieding: Giga Stuk Jong Belegen Kaas 48+ | voor 9,99 €9,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Aardappelgratin kaas 500gr. 500gr €2,39
+ccb156ba | AANB | poiesz | regel: 150 g geraspte kaas | aanbieding: Vergeer geraspte kaas jong belegen | voor 1,50 €1,50 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Uniekaas geraspte kaas belegen 150 gram €2,89
+4c59577e | AANB | ah | regel: 125 g mozzarella | aanbieding: Galbani Mozzarella | 25% korting €1,34 (was €1,79) | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Mozzarella 200 g €0,99
+200ff6cf | AANB | dekamarkt | regel: 125 g mozzarella | aanbieding: Wagner Piccolinis mozzarella tomaat 9 stuks | voor 1,99 €1,99 | 2026-12-22 t/m 2026-12-28 | gewone keuze: Granarolo Mozzarella 125 g €1,69
+b8b8c404 | AANB | poiesz | regel: 125 g mozzarella | aanbieding: Ovenschotel pangasius-mozzarella | voor 4,50 €4,50 | 2026-12-21 t/m 2026-12-26
+4605f756 | AANB | dirk | regel: 150 g roomkaas | aanbieding: Bits & Bites Hamrolletje aspergeroomkaas | voor 1,69 €1,69 | 2026-12-21 t/m 2026-12-26 | gewone keuze: MonChou Verse roomkaas 100 g €1,79
+4c4236c5 | AANB | hoogvliet | regel: 150 g roomkaas | aanbieding: Hoogvliet Verse roomkaas met kruiden | voor 2,17 €2,17 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Frischa Roomkaas 200 g €1,35
+1d9f7760 | AANB | lidl | regel: 150 g roomkaas | aanbieding: CHEF SELECT Roomkaas in tube | voor 2,29 €2,29 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Roomkaas 200 g €0,99
+fc41bc08 | AANB | dirk | regel: 1 wit brood | aanbieding: 1 de Beste Stokbrood wit | voor 0,69 €0,69 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Stokbrood wit 220 g €0,99
+d01e4708 | AANB | dirk | regel: 4 croissants | aanbieding: Danerolles Croissants 6 stuks | voor 1,49 €1,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Roomboter croissants 4 stuks 180 g €1,44
+794dd518 | AANB | jumbo | regel: 4 croissants | aanbieding: Jumbo's croissant | voor 3,95 €3,95 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Jumbo - Croissants - 6 Stuks 240 g €1,48
+91c71740 | AANB | dirk | regel: 1 pot hagelslag | aanbieding: De Ruijter of Venz hagelslag | voor 2,49 €2,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Gekleurde hagelslag 400 g €0,94
+93121008 | AANB | dekamarkt | regel: 1 pot jam | aanbieding: Bonne Maman jam | voor 2,49 €2,49 | 2026-12-22 t/m 2026-12-28 | gewone keuze: Roosvicee Rozenbottel jam 340 g €2,19
+c2bf79d1 | AANB | lidl | regel: 1 pot jam | aanbieding: De Ruijter Kleintjes extra jam | voor 1,99 €1,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jam 250 g €1,69
+fa5eab07 | AANB | vomar | regel: 1 pot honing | aanbieding: Melvita Bloemenhoning | 50% korting € 3,00 €2,99 (was €5,98) | 2026-12-21 t/m 2026-12-26 | gewone keuze: Elinas griekse yoghurt honing €1,99
+e6aa7d47 | AANB | vomar | regel: 1 pak muesli | aanbieding: Holie's Crunchy Muesli | voor 4,09 €4,09 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Vomar bio muesli 500gr 500gr €2,45
+55bc3ded | AANB | dirk | regel: 1 pak cornflakes | aanbieding: Kelloggs Cornflakes | voor 2,69 €2,69 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Cornflakes 500 g €0,92
+d68989af | AANB | plus | regel: 1 pak cornflakes | aanbieding: Kellogg's Cornflakes | voor 2,79 €2,79 | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Cornflakes 500 g €1,09
+858d1618 | AANB | dirk | regel: 1 pak crackers | aanbieding: LU mini crackers | voor 1,49 €1,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Krit Crackers 100 g €0,59
+0bfb7596 | AANB | jumbo | regel: 1 pak crackers | aanbieding: Party crackers | 50% korting € 3,00 €2,99 (was €5,98) | 2026-12-25 t/m 2026-12-31 | gewone keuze: Party crackers 6 Stuks €2,99
+2f5a822e | AANB | vomar | regel: 1 pak crackers | aanbieding: LU Crackers | voor 1,79 €1,79 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Spaanse maaltijd cracker 265gr 265gr €1,99
+398241ce | AANB | lidl | regel: 500 g pasta | aanbieding: Deluxe Luxe pasta | voor 2,49 €2,49 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Spaghetti 500 g €0,29
+e02cb944 | AANB | plus | regel: 500 g pasta | aanbieding: Honig Dieren Pasta | 2 voor 2.99 €1,50 (was €2,55) | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Spaghetti 500 g €0,45
+b4a9d176 | AANB | poiesz | regel: 500 g pasta | aanbieding: De Cecco pasta | 1+1 GRATIS €1,50 (was €2,99) | 2026-12-21 t/m 2026-12-26 | gewone keuze: Golden Fresh Spaghetti Bolognese 1000 gram €4,99
+efae0c07 | AANB | vomar | regel: 500 g pasta | aanbieding: De Cecco Pasta | voor 1,49 €1,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Fl.brand trassi pasta 25gr 25gr €0,79
+33995521 | AANB | hoogvliet | regel: 1 pot pesto | aanbieding: Hoogvliet Verse groene pesto | voor 2,49 €2,49 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Bio+ Groene pesto 140 g €1,69
+1a2748da | AANB | plus | regel: 1 pot pesto | aanbieding: PLUS Luxe Gemarineerde Artisjok rode pesto | 2 voor 4.49 €2,25 (was €2,79) | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Pesto groen 190 g €1,13
+91b1c3ac | AANB | poiesz | regel: 1 pot pesto | aanbieding: Groene pesto bakje | voor 2,59 €2,59 | 2026-12-21 t/m 2026-12-26
+85071599 | AANB | jumbo | regel: 1 pak kroepoek | aanbieding: Conimex kroepoek | voor 0,99 €0,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Vegan Kroepoek 75 g 75 g €1,09
+f319e1ab | AANB | dekamarkt | regel: 1 blik tomatenblokjes | aanbieding: Heinz Tomatenblokjes knoflook | voor 0,99 €0,99 | 2026-12-22 t/m 2026-12-28 | gewone keuze: Bio+ Tomatenblokjes 400 g €0,65
+85d7f7be | AANB | jumbo | regel: 1 blikje tomatenpuree | aanbieding: Mutti Tomatenpuree 140g | 2e halve prijs €1,24 (was €1,65) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Tomatenpuree 4 x 140 g 4 x 140 g €2,15
+323c85ba | AANB | dirk | regel: 1 pot olijven | aanbieding: Bits & Bites Olijven knoflook groen | voor 1,69 €1,69 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Amogusti Olijven gevuld met ansjovis 200 g €1,15
+ed328e22 | AANB | hoogvliet | regel: 1 pot olijven | aanbieding: Hoogvliet Olijven knoflook | voor 1,99 €1,99 | 2026-12-25 t/m 2026-12-31 | gewone keuze: G'woon Groene olijven 220 g €1,08
+12a69c56 | AANB | jumbo | regel: 1 pot olijven | aanbieding: Jumbo's Griekse olijven | voor 6,00 €6,00 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Jumbo Olijven Mammoet 130 g 130 g €2,29
+3eb6d6bb | AANB | lidl | regel: 1 pot olijven | aanbieding: Chef Select Groene olijven | voor 1,79 €1,79 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Kalamata olijven 200 g €1,69
+2b510ca2 | AANB | plus | regel: 1 pot olijven | aanbieding: Feestelijk PLUS Luxe grote olijven | voor 2,99 €2,99 | 2026-12-26 t/m 2027-01-01 | gewone keuze: PLUS Olijven knoflook 130 g €2,39
+dbee756a | AANB | dirk | regel: 1 pot mayonaise | aanbieding: Hellmann's of Calvé mayonaise | voor 2,39 €2,39 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Mayonaise 350 ml €0,49
+4937a67d | AANB | jumbo | regel: 1 pot mayonaise | aanbieding: Truffel mayonaise | voor 1,99 €1,99 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Jumbo Mayonaise Romig 350 ML 350 ml €0,39
+09b63cd6 | AANB | lidl | regel: 1 pot mayonaise | aanbieding: DELUXE Luxe mayonaise | voor 1,99 €1,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Mayonaise 650 ml €0,64
+c71caa74 | AANB | vomar | regel: 1 pot mayonaise | aanbieding: Calvé of Hellmann's Mayonaise | voor 3,29 €3,29 | 2026-12-21 t/m 2026-12-26
+801ca2cc | AANB | aldi | regel: 1 pot mayonaise | aanbieding: Gourmet Mayonaise | -27% €1,29 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Mayonaise 650 ml €0,99
+cbb0ab4c | AANB | ah | regel: 1 pot fritessaus | aanbieding: Remia Fritessaus halfvol | 1+1 gratis €1,12 (was €2,25) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Oliehoorn Fritessaus 0.75 l €2,49
+9db9e267 | AANB | dekamarkt | regel: 1 fles olijfolie | aanbieding: Filippo Berio olijfolie | voor 7,99 €7,99 | 2026-12-22 t/m 2026-12-28 | gewone keuze: Bio+ Olijfolie mild 500 ml €6,29
+15f7a341 | AANB | lidl | regel: 1 fles olijfolie | aanbieding: Deluxe Olijfolie | voor 6,99 €6,99 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Olijfolie 500 ml €5,89
+1193db70 | AANB | poiesz | regel: 1 fles olijfolie | aanbieding: Carapelli biologische olijfolie | voor 4,99 €4,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: g'woon Olijfolie Traditioneel 250 milliliter €3,49
+afc00605 | AANB | aldi | regel: 1 fles olijfolie | aanbieding: PEPE Olijfolie | voor 3,19 €3,19 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Olijfolie 250 ml €3,25
+f9a1873c | AANB | dekamarkt | regel: 2 el olijfolie | aanbieding: Filippo Berio olijfolie | voor 7,99 €7,99 | 2026-12-22 t/m 2026-12-28 | gewone keuze: Bio+ Olijfolie mild 500 ml €6,29
+a22e223e | AANB | lidl | regel: 2 el olijfolie | aanbieding: Deluxe Olijfolie | voor 6,99 €6,99 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Olijfolie 500 ml €5,89
+7903b65e | AANB | poiesz | regel: 2 el olijfolie | aanbieding: Carapelli biologische olijfolie | voor 4,99 €4,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: g'woon Olijfolie Traditioneel 250 milliliter €3,49
+3a2735c2 | AANB | aldi | regel: 2 el olijfolie | aanbieding: PEPE Olijfolie | voor 3,19 €3,19 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Olijfolie 250 ml €3,25
+d6b5f6ae | AANB | lidl | regel: 1 l frituurolie | aanbieding: Vita D'Or Frituurolie | voor 8,49 €8,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Frituurolie 3l 3 l €5,45
+8bd66b15 | AANB | plus | regel: 1 l frituurolie | aanbieding: Diamant Frituurolie | voor 9,99 €9,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Frituurolie 2000 ml €4,65
+0601839a | AANB | dekamarkt | regel: 200 g cashewnoten | aanbieding: G'woon cashewnoten | voor 2,49 €2,49 | 2026-12-22 t/m 2026-12-28 | gewone keuze: Smaakt Cashewnoten 200 g €4,89
+44bb1436 | AANB | dirk | regel: 200 g cashewnoten | aanbieding: Cashewnoten | voor 1,99 €1,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Cashewnoten ongezouten 170 g €3,19
+37b300bf | AANB | ah | regel: 200 g amandelen | aanbieding: AH Excellent meringuerol karamel en amandel | voor 5,99 €5,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Amandelen gezouten 150 g €1,69
+15cd6276 | AANB | vomar | regel: 1 blik ananas | aanbieding: Ananas | voor 1,79 €1,79 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Ananas €1,99
+45a5c4ae | AANB | jumbo | regel: 1 tl kaneel | aanbieding: Tulband kaneel | voor 4,99 €4,99 | 2026-12-25 t/m 2026-12-31 | gewone keuze: Jumbo Kaneel 29 g 29 g €1,99
+5380269a | AANB | lidl | regel: 1 tl kaneel | aanbieding: Cronuts kaneel | voor 1,99 €1,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Kaneel 40 g €0,85
+2c2d8db2 | AANB | dirk | regel: zout | aanbieding: Silvo Himalaya zout | voor 1,39 €1,39 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Jozo Tafelzout 125 g €0,57
+41880c52 | AANB | dirk | regel: peper | aanbieding: Silvo Peper zwart | voor 1,39 €1,39 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Peper wit 60 g €0,87
+bd52e9f9 | AANB | hoogvliet | regel: peper | aanbieding: Rosbief naturel of peper | voor 2,99 €2,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Rosbief naturel of peper €3,65
+4d25cb78 | AANB | aldi | regel: peper | aanbieding: Gourmet Pittige pepers | voor 3,49 €3,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Zwarte peper 50 g €0,88
+5d22c5f7 | AANB | jumbo | regel: 1 l sinaasappelsap | aanbieding: Jumbo Vers Geperste Sinaasappelsap 1 L | 1+1 gratis €1,98 (was €3,95) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Sinaasappelsap 1 L 1 l €1,05
+dd0df859 | AANB | plus | regel: 1 l sinaasappelsap | aanbieding: Appelsientje Sinaasappelsap | 2 voor 3.99 €2,00 (was €2,99) | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Sinaasappelsap 330 ml €0,69
+ff451964 | AANB | aldi | regel: 1 l sinaasappelsap | aanbieding: Rio d'Oro sinaasappelsap | voor 1,99 €1,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Sinaasappelsap 1.5 l €1,19
+1569667b | AANB | jumbo | regel: 1 l appelsap | aanbieding: Jumbo Vers Geperste Sinaasappelsap 1 L | 1+1 gratis €1,98 (was €3,95) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Appelsap 1 L 1 l €1,29
+a0e78a14 | AANB | plus | regel: 1 l appelsap | aanbieding: Appelsientje Sinaasappelsap | 2 voor 3.99 €2,00 (was €2,99) | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Appelsap 6 st €1,49
+ebca80c9 | AANB | aldi | regel: 1 l appelsap | aanbieding: Rio d'Oro sinaasappelsap | voor 1,99 €1,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Appelsap 1.5 l €1,45
+01bbdfc8 | AANB | ah | regel: 1,5 l cola | aanbieding: Coca-Cola Light | 4 voor 5.99 €1,50 (was €2,49) | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Cola regular 1.5 l €0,79
+56ca9dcf | AANB | hoogvliet | regel: 1,5 l cola | aanbieding: Bacardi Bacardi & Cola | 50% korting € 3,00 €2,69 (was €5,38) | 2026-12-21 t/m 2026-12-27 | gewone keuze: G'woon Cola €0,69
+1be7ef6d | AANB | lidl | regel: 1,5 l cola | aanbieding: Bacardi Coca-Cola | -25% €2,02 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Cola €0,74
+b8cb1aaf | AANB | poiesz | regel: 1,5 l cola | aanbieding: Coca-Cola | voor 4,00 €4,00 | 2026-12-21 t/m 2026-12-26 | gewone keuze: G'woon squeeze mixpak sinas en cola 6 stuks €2,64
+ed056815 | AANB | vomar | regel: 1,5 l cola | aanbieding: Coca-Cola Regular of Zero | voor 2,50 €2,50 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Coca cola reg gekoeld 375ml 375ml €1,59
+7ae615ad | AANB | aldi | regel: 1,5 l cola | aanbieding: River Cola | voor 0,67 €0,67 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Cola regular 1.5 l €0,79
+c3d36be0 | AANB | ah | regel: 6 flessen water | aanbieding: Spa Finesse licht bruisend mineraalwater | 2+1 gratis €0,79 (was €1,19) | 2026-12-21 t/m 2026-12-27 | gewone keuze: AH Water koolzuurvrij 0.5 l €0,29
+4997cc20 | AANB | dekamarkt | regel: 6 flessen water | aanbieding: Pellegrino bruisend mineraalwater | voor 0,99 €0,99 | 2026-12-22 t/m 2026-12-28 | gewone keuze: Gedemineraliseerd water 1 liter €0,84
+04a0e4cf | AANB | dirk | regel: 6 flessen water | aanbieding: San Pellegrino Bruisend mineraalwater | voor 0,99 €0,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Gedemineraliseerd water 1 liter €0,79
+738b174c | AANB | jumbo | regel: 6 flessen water | aanbieding: Healthy People Hydrating Kokos Water 1 L | voor 1,99 €1,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Mineraalwater Bruisend 6 x 500ML 6 x 500 ml €2,29
+e658733a | AANB | plus | regel: 6 flessen water | aanbieding: San Pellegrino Mineraalwater | voor 0,99 €0,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Mineraalwater met koolzuur 500 ml €0,39
+79160392 | AANB | poiesz | regel: 6 flessen water | aanbieding: Rivella, 7-UP, Royal Club of Sourcy vitamin water | 1+1 GRATIS €1,20 (was €2,39) | 2026-12-21 t/m 2026-12-26 | gewone keuze: Addmoore vitamin water lime 0.50 liter €1,22
+590dffd7 | AANB | ah | regel: 1 pak koffie | aanbieding: Perla Huisblends Espresso oploskoffie | 1+1 gratis €1,50 (was €2,99) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Van Nelle Filterkoffie voordeelpak 500 g €10,99
+ec23749f | AANB | dirk | regel: 1 pak koffie | aanbieding: Lavazza filterkoffie | voor 3,49 €3,49 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Filterkoffie roodmerk 250 g €3,29
+067af189 | AANB | jumbo | regel: 1 pak koffie | aanbieding: Douwe Egberts Décafé Filterkoffie 250 g | 2e halve prijs €4,34 (was €5,79) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Van Nelle Filterkoffie 2 x 250 g 2 x 250 gram €10,49
+a6bb4435 | AANB | lidl | regel: 1 pak koffie | aanbieding: Feest bij de koffie | voor 12,00 €12,00 | 2026-12-21 t/m 2026-12-27 | gewone keuze: DE filterkoffie €6,49
+12d44498 | AANB | plus | regel: 1 pak koffie | aanbieding: PLUS Snelfilterkoffie | voor 2,99 €2,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: PLUS Koffie wafels 150 g €1,49
+7a528add | AANB | ah | regel: 500 g koffiebonen | aanbieding: Perla Huisblends Intens koffiebonen | 1+1 gratis €4,25 (was €8,49) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Perla Huisblends Decaf koffiebonen 500 g €8,49
+abb72e8a | AANB | jumbo | regel: 500 g koffiebonen | aanbieding: Douwe Egberts Intens Koffiebonen 500 g | 2e halve prijs €8,09 (was €10,79) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo's Beste Koffiebonen Decaf 500 g 500 g €8,49
+b3340444 | AANB | lidl | regel: 500 g koffiebonen | aanbieding: Douwe Egberts Koffiebonen | voor 6,99 €6,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Koffiebonen 500 g €3,99
+967df016 | AANB | jumbo | regel: 1 pak thee | aanbieding: Pickwick Spijsvertering Kruiden Thee 20 Stuks | voor 0,99 €0,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Bosvruchten Thee 20 Stuks 30 g €0,65
+46eeeaf1 | AANB | vomar | regel: 1 pak thee | aanbieding: Lipton Thee | voor 1,79 €1,79 | 2026-12-21 t/m 2026-12-26
+8be7a2a6 | AANB | aldi | regel: 1 pak thee | aanbieding: Clipper Thee | voor 1,89 €1,89 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Thee 20 zakjes €0,85
+c66100c0 | AANB | dirk | regel: 1 pak koffiemelk | aanbieding: Melkan koffiemelk Halfvol. Pak 471 ml. | voor 0,79 €0,79 | 2026-12-21 t/m 2026-12-26 | gewone keuze: Melkan Koffiemelk vol 7.5% 500 ml €0,69
+92788d6c | AANB | dirk | regel: 1 pak toiletpapier | aanbieding: Page vochtig toiletpapier | 54% KORTING €0,99 (was €2,15) | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Toiletpapier 4 rollen 3laags maxi rol 4 stuks €1,95
+fc607b4c | AANB | jumbo | regel: 1 pak toiletpapier | aanbieding: Nalys Excellence Toiletpapier 8 Rollen | 1+1 gratis €3,79 (was €7,59) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Sensitive Vochtig Toiletpapier 40 Stuks €0,89
+7610e808 | AANB | vomar | regel: 1 pak toiletpapier | aanbieding: Perla Toiletpapier | voor 3,99 €3,99 | 2026-12-21 t/m 2026-12-26
+ddde5e19 | AANB | dekamarkt | regel: 1 rol keukenpapier | aanbieding: Edet Keukenpapier 6 rol | 1+1 gratis €5,25 (was €10,49) | 2026-12-22 t/m 2026-12-28 | gewone keuze: Perla Keukenpapier 8 rollen pak €5,99
+b8e0c1e6 | AANB | jumbo | regel: 1 rol keukenpapier | aanbieding: Nalys Wish Dubbelrol Keukenpapier 2=4 rol | 1+1 gratis €2,60 (was €5,19) | 2026-12-21 t/m 2026-12-27 | gewone keuze: Jumbo Ecologisch Keukenpapier 3 Laags 3 Rollen €2,59
+3765ddea | AANB | aldi | regel: 1 fles afwasmiddel | aanbieding: Dreft Max power afwasmiddel | voor 2,49 €2,49 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Afwasmiddel 1 l €0,82
+4ffdd2f4 | AANB | dirk | regel: 1 fles wasmiddel | aanbieding: Ariel wasmiddel | voor 9,99 €9,99 | 2026-12-21 t/m 2026-12-26 | gewone keuze: 1 de Beste Vloeibaar wasmiddel kleur 1.1 liter €2,89
+753e5075 | AANB | aldi | regel: 1 fles wasmiddel | aanbieding: Witte Reus wasmiddel | voor 9,99 €9,99 | 2026-12-21 t/m 2026-12-27 | gewone keuze: Vloeibaar wasmiddel 20 wasbeurten €2,93
+25566bb1 | AANB | dirk | regel: 1 tube tandpasta | aanbieding: Elmex tandpasta | 61% KORTING €2,49 (was €6,38) | 2026-12-21 t/m 2026-12-26 | gewone keuze: Tandpasta whitening 125 ml €0,78
 
 ## PRODUCTKEUZES (regex-toets zegt fout)
-76e28cd9 | PROD | dirk | regel: 1 kg zoete aardappel | gekozen: 1 de Beste Friet zoete aardappel 600 g €2,75 | regex-toets: moet /zoete aardappel|aardappelen zoet/, niet /friet|chips|partjes/
-34d4e0bf | PROD | dirk | regel: 2 citroenen | gekozen: 1 de Beste Vruchtenthee citroen kop 20 zakjes 30 g €0,68 | regex-toets: moet /citroen/, niet /sap|thee|limonade|afwas|reinig|taart|cake|ijs|siroop|smaak|zeep|kip|peper|drink/
-d9ad9dbb | PROD | hoogvliet | regel: 200 g amandelen | gekozen: G'woon Amandel kerstkoeken 250 g €2,79 | regex-toets: moet /amandel/, niet /drink|melk|spijs|koek|pasta|boter|olie|krokant|schaafsel|meel|spray|zeep|cake|reep|gebak/
+06a4732d | PROD | aldi | regel: 1 rode ui | gekozen: Uien 2 kg €1,89 (vervanger) | regex-toets: moet /rode ui/, niet /ring|chips|gebakken|saus/
+a26d19bb | PROD | dirk | regel: 2 biefstukken | gekozen: Belsun Ananas stukken 850 ml €1,79 (vervanger) | regex-toets: moet /biefstuk/, niet /ossenworst|vega|plantaardig|chips/
+27f00f32 | PROD | aldi | regel: 1 tl komijn | gekozen: Goudse kaasstuk 48+ komijn 520 g €4,99 | regex-toets: moet /komijn|djinten|cumin/, niet /kaas/

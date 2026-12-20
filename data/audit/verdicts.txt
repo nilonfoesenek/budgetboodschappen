@@ -1,13 +1,37 @@
-eafc4a9f|fout|gepelde tomaten in blik bij verse tomaten
-f89bc2ac|fout|pompoenbrood is geen pompoen
-8ef5d2f5|fout|Bonne Maman aardbeien & frambozen is jam, geen verse aardbeien
-f20857c7|fout|gerookte kipfilet is beleg, geen vers vlees
-fb0590da|fout|kwark met kokossmaak bij gewone magere kwark
-26670d64|fout|kip pesto is vlees, geen pot pesto
-05d7df6a|fout|verse babymais bij blik mais
-8b6c32bc|fout|poedersuikervormpjes zijn geen kristalsuiker
-007a7358|fout|decoratievormpjes, geen pak poedersuiker
-9f3286ec|fout|komijnekaas is geen komijn
-76e28cd9|fout|zoete-aardappelfriet bij verse zoete aardappel
-34d4e0bf|fout|citroenthee is geen citroen
-d9ad9dbb|fout|amandelkerstkoeken zijn geen amandelen
+75e35fda|fout|bruschette (snack) is geen knoflook
+fff22a00|fout|gepelde tomaten in blik bij verse tomaten
+19d7fe12|fout|gepelde tomaten in blik bij verse tomaten
+12cbef95|fout|desembrood pompoen is geen pompoen
+20d10020|fout|pers-sinaasappels zijn geen appels
+90e06382|fout|gevulde aardappels zijn geen appels
+7701a571|fout|gedroogde fruitschijfjes zijn geen sinaasappels
+28b54597|fout|koekjes met aardbeismaak zijn geen aardbeien
+31498aa4|fout|roomkaasbal mango is geen mango
+8e5e945f|fout|appel-mangosap is geen mango
+9ccc7c9e|fout|kiwi-drankje/shot is geen kiwi
+9388d831|fout|roasted kipfilet is beleg, geen vers vlees
+afae35a5|fout|versgesneden kipfilet is beleg, geen vers vlees
+00f63be8|fout|mini broodjes hamburger zijn een snack
+5713a7e0|fout|ovenschotel is een gerecht, geen varkenshaas
+d9887591|fout|prijs onzin (1.199,00 gelezen als 1,19)
+0a79441f|fout|mini-pizza's met salami zijn geen salami
+200ff6cf|fout|mini-pizza's met mozzarella zijn geen mozzarella
+b8b8c404|fout|ovenschotel pangasius is geen mozzarella
+4605f756|fout|hamrolletje is geen roomkaas
+0bfb7596|fout|party crackers (knalbonbons) zijn geen crackers
+37b300bf|fout|meringuerol is geen amandelen
+45a5c4ae|fout|tulband (cake) is geen kaneel
+5380269a|fout|cronuts zijn geen kaneel
+bd52e9f9|fout|rosbief is geen peper
+4d25cb78|fout|pittige pepers (groente) zijn geen zwarte peper
+1569667b|fout|sinaasappelsap bij appelsap
+a0e78a14|fout|sinaasappelsap bij appelsap
+ebca80c9|fout|sinaasappelsap bij appelsap
+56ca9dcf|fout|Bacardi-cola is alcohol
+1be7ef6d|fout|Bacardi-cola is alcohol
+738b174c|fout|kokoswater is geen flessenwater
+79160392|fout|frisdrank (Rivella/7-UP) is geen water
+a6bb4435|fout|feestgebak bij de koffie is geen koffie
+92788d6c|fout|vochtig toiletpapier is ander product
+a26d19bb|fout|ananasstukken zijn geen biefstuk
+27f00f32|fout|komijnekaas is geen komijn
