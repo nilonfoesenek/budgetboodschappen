@@ -1,4 +1,4 @@
-Extra grote kruimige aardappelen | 3 kg | 3.69
+Extra grote aardappelen | 3 kg | 3.69
 Kruimige aardappelen | 1 kg | 1.19
 Aardappelpartjes gekruid | 450 g | 1.29
 Vastkokende aardappelen | 1 kg | 1.19
@@ -6,6 +6,7 @@ Krieltjes | 500 g | 0.99
 Vrij vastkokende aardappelen | 2.5 kg | 2.99
 Aardappelschijfjes spek & ui | 500 g | 1.99
 Mini krieltjes | 700 g | 1.29
+Stamppotaardappelen | 1 kg | 1.49
 Biologische vastkokende aardappelen | 2 kg | 2.95
 Vastkokende aardappelen | 3 kg | 3.69
 Aardappelpuree | 500 g | 1.66
@@ -15,7 +16,6 @@ Aardappelpartjes Toscaanse stijl | 500 g | 0.99
 Aardappelschijfjes | 500 g | 0.94
 Mini-krieltjes bistro gekruid | 500 g | 1.16
 Zoete aardappelen | 750 g | 2.29
-Stamppotaardappelen | 1 kg | 1.49
 Verse friet | 700 g | 1.79
 Kookaardappelen vast | 500 g | 0.89
 Kookaardappelen kruimig | 500 g | 0.89
@@ -24,14 +24,15 @@ Kistje bladmandarijnen | per kist | 4.99
 Mandarijnen | 1 kg | 1.99
 Blauwe bessen | 125 g | 1.99
 Vijgen | per stuk | 0.59
+Sungold kiwi's | 500 g | 3.99
+Stoofperen | 1 kg | 1.99
 Kakifruit | 1 kg | 2.99
 Minneola's | 1 kg | 1.99
-Sungold kiwi's | 500 g | 3.99
 Handsinaasappels | 2 kg | 2.89
-Stoofperen | 1 kg | 1.99
+Watermeloen | per kilo | 1.20
+Cranberry's | 250 g | 2.49
 Groene kiwi's | 1 kg | 3.79
 Galiameloen | per kilo | 2.29
-Watermeloen | per kilo | 1.20
 Fairtrade junior bananen | per tros | 1.69
 Watermeloen | per stuk | 5.49
 Eetrijpe mango's | per stuk | 2.49
@@ -44,7 +45,7 @@ Elstar appels | 1.5 kg | 1.99
 Ananas | per stuk | 1.99
 Citroenen | 500 g | 1.49
 Eetrijpe mango | per stuk | 1.79
-Mini-pruim-trostomaatjes | 300 g | 2.59
+Mini-pruimtrostomaatjes | 300 g | 2.59
 Granny Smith appels | 4 stuks | 2.89
 Eetrijpe avocado's | 2 stuks | 2.49
 Kiwi's gold | 500 g | 3.49
@@ -60,12 +61,12 @@ Aardbeien | 400 g | 3.49
 Appels | 6 stuks | 2.99
 Doyenne du comice peren | 1 kg | 1.99
 Nederlandse pruimen | 500 g | 2.99
-Cranberry's | 250 g | 2.49
 Blauwe bessen | 300 g | 3.79
 Groene kiwi's | 4 stuks | 2.49
 Appels | 6 stuks | 2.99
 Pitloze witte druiven | 500 g | 2.49
 Aardbeien | 250 g | 2.99
+Goudreinetten | 1.5 kg | 3.29
 Avocado's | 700 g | 2.79
 Frambozen | 125 g | 1.79
 Granaatappel | per stuk | 0.99
@@ -74,12 +75,13 @@ Pruimen | 500 g | 1.89
 Groene asperges | 350 g | 3.85
 Gele uien | 1 kg | 0.89
 Uien | 5 kg | 2.89
+Biologische rode bieten | 500 g | 1.25
 Zoete aardappelen | 1.5 kg | 1.99
 Zoete puntpaprika's | 500 g | 1.69
-Biologische rode bieten | 500 g | 1.25
 Sperziebonen | 500 g | 1.99
 Prei | per stuk | 0.55
 Witlof | 500 g | 1.25
+Haricots verts | 250 g | 1.99
 Biologische paprika's | 2-pack | 2.49
 Biologische komkommer | per stuk | 1.49
 Biologische trostomaten | 500 g | 2.69
@@ -102,7 +104,6 @@ Rode paprika | per stuk | 0.99
 Basilicum in pot | per stuk | 1.89
 Bosui | 120 g | 0.89
 Champignons | 250 g | 1.09
-Haricots verts | 250 g | 1.99
 Bieslook in pot | per stuk | 1.89
 Flespompoen | per stuk | 1.99
 Pompoen Hokkaido | per stuk | 1.59
@@ -112,11 +113,11 @@ Maïskolven | 400 g | 2.49
 Rode kool | per stuk | 1.49
 Snacktomaten | 250 g | 1.49
 Radijs | 250 g | 0.89
-Komkommer | per stuk | 0.79
+Komkommer | per stuk | 0.85
 Bospeen | 700 g | 1.49
 Kastanjechampignons | 250 g | 1.69
 Aubergine | per stuk | 0.79
-Bloemkool | per stuk | 1.89
+Bloemkool | per stuk | 1.95
 Trostomaten | 500 g | 1.99
 Romatomaten | 750 g | 2.89
 Courgette | per stuk | 0.72
@@ -424,7 +425,7 @@ Alpenmelk chocolade | 100 g | 0.79
 Milk sticks | 100 g | 0.99
 Mini-candybars | 350 g | 2.59
 Mini-candybars | 350 g | 2.59
-Alpenmelk chocolade met hazelnoot | 100 g | 0.69
+Alpenmelk chocolade met hazelnoot | 100 g | 0.85
 Choco & Biscuit cappuccino | 300 g | 3.69
 Choco peanuts | 400 g | 2.35
 Milk friends | 200 g | 2.19
@@ -523,8 +524,8 @@ Mini-Turks brood | inhoud: 2 stuks, 200 g | 0.99
 Meergranentriangels | inhoud: 2 stuks, 180 g | 1.17
 Mini-saucijzen- of worstenbroodjes | inhoud: 15-16 stuks | 1.99
 Croissants | 4 stuks | 1.45
-Steenovenbroodjes | 4 stuks, 300 g | 2.19
-Baguettes wit | inhoud: 2 stuks, 300 g | 0.66
+Steenovenbroodjes | 4 stuks, 300 g | 4.38
+Baguettes wit | 2 stuks, 300 g | 0.66
 Petit pains meergranen | 4 stuks | 1.59
 Baguettes meergranen | 2 stuks | 1.59
 Maaltijd bowls | 400 g | 2.49
@@ -688,6 +689,7 @@ Appelstroop | 450 g | 0.79
 Aardbeienjam | 450 g | 1.19
 Kersenjam | 450 g | 1.19
 Confettini cakejes | inhoud: 6 stuks, 200 g | 1.69
+Speculaasbrokken | 4 stuks, 500 g | 1.39
 Suikerwafel met cacaobedekking | inhoud: 7 stuks, 420 g | 1.99
 Aardbeienkoeken | inhoud: 8 stuks, 440 g | 1.99
 Roomboter vulkoeken | inhoud: 6 stuks, 420 g | 2.49
@@ -1216,7 +1218,7 @@ Silk Harmony zakdoekjes | 15x10 zakdoekjes | 2.39
 2-laags tissues | 200 vellen | 1.29
 2-laags premium keukenpapier | 4 rollen | 2.99
 2-laags maxi keukenpapier | per pak | 2.89
-3-laags toiletpapier | 12 rollen | 3.52
+3-laags toiletpapier | 12 rollen | 3.59
 3-laags servetten | 30 stuks | 1.49
 4-laags toiletpapier | 9 rollen | 3.99
 Tissues 4-laags met lotion 100 vel | 100 vellen | 1.79
@@ -1232,6 +1234,7 @@ Zoute sticks | 250 g | 0.55
 Roomboter kaasvlinders | 100 g | 1.49
 Twisted sticks | 150 g | 1.18
 Roomboter kaaskantjes | 100 g | 1.49
+Snackbox | 300 g | 1.49
 Paprika- of naturelchips | 50 g | 0.50
 Crackers 3-pack | 3x75 g | 1.39
 Grissini | 125 g | 0.75
@@ -1282,7 +1285,7 @@ Waspoeder kleur | 30 wasbeurten | 4.29
 Vloeibaar wasmiddel | 20 wasbeurten | 2.93
 Wasmiddel kleur of wit | 28 wasbeurten | 2.49
 American style pizza | 435-455 g | 2.99
-Takeaway pizza | 141-186 g | 4.29
+Takeaway pizza | 441-486 g | 4.29
 Proteïne notenmix | 150 g | 1.49
 Pinda's geroosterd en gezouten | 250 g | 0.78
 Borrelnoten provençale | 300 g | 1.25
@@ -1290,6 +1293,7 @@ Borrelnoten cocktail | 300 g | 1.25
 Krul- of wafelfriet | 600 g | 1.99
 Dun gesneden friet | 1 kg | 1.47
 High protein wraps | inhoud: 8 stuks, 320 g | 1.69
+Muffins | 4 stuks, 360 g | 2.18
 Noten fruit mix bar | 200 g | 2.19
 Gezouten pistachenoten | 160 g | 2.96
 Chocolate chip cookies | 200 g | 1.41
@@ -1338,7 +1342,7 @@ Rozijnen | 500 g | 2.49
 Dry roasted notenmix | 125 g | 1.69
 Notenmix ongebrand | 200 g | 2.25
 Cranberry notenmelange | 200 g | 2.19
-Pecannoten | 200 g | 4.29
+Ongezouten pecannoten | 200 g | 4.29
 Cranberrymelange ongezouten | 160 g | 2.49
 Studentenhaver ongezouten | 200 g | 2.99
 Cashewnoten gezouten | 170 g | 3.19
@@ -1405,11 +1409,11 @@ Kruidenthee | 20 zakjes | 1.45
 Rooibosthee | 20 zakjes | 0.96
 Vruchtenthee | 20 zakjes | 1.39
 Baby waterdoekjes | 80 stuks | 1.69
-Keelpijn zuigtabletten honing & citroen | 24 stuks | 2.99
 Vitamine bruistabletten | 20 stuks | 1.49
-Vloeibare paracetamol 500 mg capsules | 20 caps | 2.99
+Keelpijn zuigtabletten honing & citroen | 24 stuks | 2.99
 Creatinepoeder | 300 g | 4.99
 Whey proteïnepoeder | 300 g | 6.89
+Vloeibare paracetamol 500 mg capsules | 20 caps | 2.99
 Men+care deodorant | 150 ml | 4.39
 Deodorant original | 150 ml | 3.99
 Maandverband normaal&nacht | per pak | 0.83
@@ -1417,12 +1421,13 @@ Tampons | 40-56 stuks | 1.71
 Incontinentie-inlegkruisjes | 24-28 stuks | 1.78
 Triple action plus kunstgebitreiniger | 30 tabletten | 2.49
 2-voudig scheersysteem | per set | 4.95
-Tissues XXL-box 3-laags | 180 vellen | 2.49
+3-laags XXL tissues | 180 vellen | 2.49
 Bier krat | 24x0.3 l | 5.49
 4-pack tripel | 4x33 cl | 4.39
 4-pack quadrupel | 4x33 cl | 4.99
-Lager premium | 0.5 l | 0.99
+Premium pilsener 6-pack | 6x330 ml | 5.99
 6-pack cerveza 0.0% | 6x33 cl | 4.49
+Lager premium | 0.5 l | 0.99
 4-pack Belgisch abdijbier blond 0.0% | 4x 33 cl | 4.39
 6-pack lemon agave | 6x33 cl | 4.99
 6-pack bier | 6x33 cl | 2.29
@@ -1435,27 +1440,27 @@ Hard iced tea | 25 cl | 1.29
 Mixdrink passionfruit-martini | 25 cl | 1.29
 Amaretto | 0.7 l | 5.89
 Aperitivo of limoncello spritz | 250 ml | 0.99
-Hard seltzer | 25 cl | 1.29
-Vodka gold | 250 ml | 1.29
 Rum raspberry cocktail | 25 cl | 1.29
+Vodka gold | 250 ml | 1.29
+Hard seltzer | 25 cl | 1.29
 Whiskey cream | 0.7 l | 5.99
-Passion Martini | 50 cl | 5.99
 Limoncello | 0.7 l | 5.99
 Piña colada | 0.5 l | 4.99
+Passion Martini | 50 cl | 5.99
 Espresso Martini | 50 cl | 5.99
-Sex on the beach 0.0 | 250 ml | 1.29
 Lil Rosé Wild Berry cocktail | 0.75 l | 3.49
-Aperitivo | 0.7 l | 5.49
-Passionfruit-martini 0.0 | 250 ml | 1.29
-Rum-cola | 25 cl | 1.29
 Frambozen-bessen-vruchtenwijn | 1 l | 3.85
-Vermouth Bianco | 1 l | 3.93
+Sex on the beach 0.0 | 250 ml | 1.29
+Aperitivo | 0.7 l | 5.49
+Rum-cola | 25 cl | 1.29
+Passionfruit-martini 0.0 | 250 ml | 1.29
+Rum-lemon cocktail | 25 cl | 1.29
 Mojito 0.0 | 250 ml | 1.29
 Alcoholvrije gin | 0.5 l | 4.99
-Rum-lemon cocktail | 25 cl | 1.29
 Whisky cola | 25 cl | 1.29
 Gin-tonic cocktail | 25 cl | 1.29
 Patricio ruby port | 0.75 l | 4.85
+Vermouth Bianco | 1 l | 3.93
 Lourenço witte port | 0.75 l | 5.69
 Advocaat | 0.5 l | 4.55
 Rodiaz Medium Dry Sherry | 0.75 l | 4.87
@@ -1466,21 +1471,21 @@ Witte mini-puntjes | 10 stuks | 1.39
 Fijn volkoren | heel | 0.93
 Extra vezelrijk volkorenbrood | heel | 2.29
 Witte bollen | 12 stuks | 1.89
+Extra vezelrijk volkorenbrood half | half | 1.09
 Boeren tijger volkoren | heel | 1.09
-Luxe vloerbrood meergranen | heel | 2.19
 Vezelrijke volkorenbollen | 6 stuks | 0.99
+Luxe vloerbrood meergranen | heel | 2.19
 Fijn volkoren | half | 0.69
 Luxe vloerbrood zonnebloem | heel | 2.19
-Extra vezelrijk volkorenbrood half | half | 1.09
 Waddenbrood | heel | 2.09
 Bruin rond | heel | 0.93
 Casino wit | heel | 1.49
-Bruine bollen | 12 stuks | 1.79
 Bruin rond | half | 0.69
 Wit brood | half | 0.69
 Wit brood | heel | 0.92
 Witte bollen | 6 stuks | 0.99
 Boeren tijger wit | heel | 0.89
+Bruine bollen | 12 stuks | 1.79
 Luxe vloerbrood maïs | heel | 2.29
 Boeren tijger bruin | heel | 0.99
 Mini-roomboterrozijnenbollen | 9 stuks | 1.79
@@ -1496,11 +1501,11 @@ Reuze rozijnenbollen | 4 stuks | 1.89
 Flatbread volkoren | 4 stuks, 200 g | 1.99
 Hamburgerbroodjes | 4-6 stuks | 1.35
 Proteïnebroodjes | 4 stuks, 300 g | 1.69
+Partybrood | 200 g | 1.18
 Pitabroodjes | inhoud: 10 stuks, 500 g | 0.75
 Worstenbroodjes | inhoud: 4 stuks, 280 g | 1.75
 Italiaanse bollen | 2x100 g | 0.96
 Witte schnittbroodjes | 10 stuks | 3.70
-Partybrood | 200 g | 1.18
 Pinsa | 230 g | 2.58
 Witte kaiserbroodjes | 10 stuks | 1.85
 Focaccia knoflook-mozzarella | 300 g | 1.99
@@ -1513,12 +1518,13 @@ Meergranen baguette | per stuk | 1.25
 Stokbrood | per stuk | 0.99
 Meergranen stokbrood | per stuk | 1.09
 Volkoren bol | per stuk | 0.55
-Appelflap | per stuk | 0.98
 Speculoosvlecht | per stuk | 0.50
-Tarwe-rogge bol | per stuk | 0.55
+Appelflap | per stuk | 0.98
 Pistolet | per stuk | 0.29
+Tarwe-rogge bol | per stuk | 0.55
 Schnittbroodje | per stuk | 0.29
 Saucijzenbroodje | per stuk | 0.99
+Chocolate chip cookie | per stuk | 0.89
 Gedecoreerde donut | per stuk | 0.59
 Kaneel swirl | per stuk | 0.59
 Koffiebroodje | per stuk | 0.69
@@ -1538,12 +1544,12 @@ Italiaanse bol | per stuk | 0.49
 Frikandelbroodje | per stuk | 0.99
 Pecanbroodje | per stuk | 0.65
 Kaasbroodje | per stuk | 0.99
-Chocolate chip cookie | per stuk | 0.89
 Taartvulling | 560 g | 2.53
 Poedersuiker | 250 g | 0.94
 Kristalsuiker | 1 kg | 0.59
 Schenkstroop | 500 g | 1.58
 Vanillesuiker | 120 g | 0.56
+Gezouten noten-pindamix | 200 g. | 2.49
 Biologisch lijnzaad | 500 g | 2.19
 Biologisch lijnzaad | 500 g | 2.19
 Aardappelpartjes gekruid | 750 g | 1.27
@@ -1553,8 +1559,8 @@ Cheesecake | 450-500 g | 3.99
 Slagroomtaart | inhoud: 12 porties, 1 kg | 7.99
 Margarinebladerdeeg | inhoud: 10 plakjes, 450 g | 1.17
 Soesjes | 200-400 g | 2.19
-Tompoucen | 4-16 stuks | 2.39
 Slagroomstam | inhoud: 8 porties, 500 g | 3.99
+Tompoucen | 4-16 stuks | 2.39
 Roomboter bladerdeegplakjes | inhoud: 10 plakjes, 450 g | 2.89
 Mokkastam | inhoud: 8 porties, 500 g | 4.45
 Roomboter appeltaart | 8 porties | 4.59
@@ -1564,8 +1570,8 @@ Soesjes | inhoud: ca. 27 stuks, 400 g | 2.19
 Maaltijdschotel | 750 g | 3.79
 Italiaanse maaltijd | 500 g | 2.53
 Fitmeals high protein | 350-425 g | 5.99
-Chicken tikka masala | 750 g | 5.99
 Bami goreng | 750 g | 3.79
+Chicken tikka masala | 750 g | 5.99
 Thaise groene curry | 750 g | 4.99
 Airfryer pizza | 275-295 g | 1.99
 Turkse pizza | 3 x 540 g | 2.99
@@ -1573,10 +1579,10 @@ Döner pizza's | inhoud: 2 stuks, 600 g | 3.19
 Pizza pollo | inhoud: 2 stuks, 710 g | 3.89
 Pizza funghi of quattro formaggi | inhoud: 2 stuks, 680-730 g | 3.46
 Steenovenpizza Margherita | inhoud: 3 stuks, 900 g | 3.35
-Pizza Hawaii of speciale | inhoud: 2 stuks, 690-710 g | 3.63
 Baguettes | inhoud: 6 stuks, 750 g | 3.39
-Pizza mozzarella | inhoud: 2 stuks, 710 g | 2.48
+Pizza Hawaii of speciale | inhoud: 2 stuks, 690-710 g | 3.63
 High protein pizza | 380-400 g | 4.29
+Pizza mozzarella | inhoud: 2 stuks, 710 g | 2.48
 Pizza baguette salami | inhoud: 6 stuks, 750 g | 3.39
 Pizza tonijn | inhoud: 2 stuks, 710 g | 3.98
 Pizza salami | inhoud: 2 stuks, 640 g | 3.99
@@ -1584,16 +1590,16 @@ Chicken fillet strips | 450 g | 3.99
 Krokante kipfiletreepjes | 450 g | 4.99
 Kipnuggets | 900 g | 3.99
 Braadkuiken | 1.2 kg | 5.59
-Kipfilet | 1 kg | 8.99
 Hollandse biefstuk | inhoud: 2 stuks, 500 g | 8.99
+Kipfilet | 1 kg | 8.99
 Spareribs | 830 g | 7.69
-Kipshoarma of -gyros | 400 g | 5.29
 Lamsbiefstuk gemarineerd | inhoud: 3-5 stuks, 300 g | 8.49
+Kipshoarma of -gyros | 400 g | 5.29
 Gekruide gyros of kebab | 500 g | 5.49
 Barista-cup | 75 g | 1.29
 Schuimrol | 400 g | 4.79
 IJstaart | 450 g | 1.99
-Cheesecake | 2 stuks, 160-180 g | 2.69
+Cheesecake | 2 stuks, 160-180 g | 2.79
 Luchtige meringues | 8 stuks, 180-210 g | 2.49
 Tiramisu of chocolademousse | 400-500 g | 2.99
 Tiramisu | 500 g | 2.99
@@ -1601,9 +1607,12 @@ Compote van cranberry’s | 370-400 g | 1.99
 Macarons | 12 stuks | 3.99
 Gestoofde peertjes | 520 g | 2.49
 Veenbessen compote | 400 g | 1.99
+Ovenverse oliebollen naturel of met krenten | inhoud: 10 stuks, 600 g | 2.29
 Gestoofde appeltjes | 520 g | 2.19
+Appelbeignets | 4 stuks, 360 g | 2.49
 Beenham met saus | ca. 650 g | 6.49
 Hertenbiefstuk | 3-5 stuks, 400 g | 7.99
+Aardappelgratinrollen | 700 g | 3.49
 Ovengroenten met kruidenmarinade | 660 g | 3.99
 Kiprollade | 750 g | 5.99
 Zalm in bladerdeeg | 2 stuks, 300 g. | 3.99
@@ -1615,8 +1624,8 @@ Culinaire filetrollade | 750 g | 4.49
 Mini-varkenshaas | 150 g | 2.29
 Aardappelgratin met truffelroomsaus | 450 g | 2.99
 Hasselback aardappelen | 450 g | 2.39
-Stoofpotje kip | 390 g | 3.29
 Knolselderij-puree | 400 g | 2.49
+Stoofpotje kip | 390 g | 3.29
 Pommes duchesse | 1 kg | 1.99
 Zoete aardappel puree | 400 g | 2.49
 Luxe soep | 570 ml | 1.69
@@ -1625,11 +1634,12 @@ Hollandaisesaus |  | 1.79
 Gourmet mini's gemarineerde kip | 150 g | 2.29
 Rundercarpaccio met pesto | 128 g | 3.79
 Ravioloni | 250 g | 2.49
+Geitenkaas met spek | 4 stuks, 120 g | 2.99
 Rode wijn-portsaus | 200 ml | 1.79
 Peperroomsaus | 200 ml | 1.79
 Champignonsaus | 200 ml | 1.29
 Grana Padano | 200 g | 3.45
-Kaasfondue | 400 g | 3.49
+Kaasfondue met Zwitserse kaas | 400 g | 3.49
 Crème brûlée | inhoud: 2 stuks, 200 g | 1.99
 Truffelmayonaise | 200 ml | 1.79
 Feestbrood | 750 g | 1.89
@@ -1650,26 +1660,26 @@ Mini-loempia’s eend & hoisin | 12 stuks, 216 g. | 2.49
 Tomatenbasilicumsoep | 570 ml | 2.29
 Fruits de mer soep | 570 ml | 2.79
 Ossenstaartsoep | 570 ml | 2.29
-Luxe mayonaise | 200 ml | 1.79
 Mosterdsoep | 570 ml | 2.29
+Luxe mayonaise | 200 ml | 1.79
 Garnalen-, serranoham- of kaaskroketjes | 6 stuks, 240 g | 3.49
 Fuet trio | 240 g | 4.99
 Borrelchips | 100 g | 1.69
-Chutney | 135-140 g | 0.99
 Kaasplateau | 233-241 g | 3.99
 Borreltoast | 120 g | 1.49
+Chutney | 135-140 g | 0.99
 Spicy kip- of oude kaasbitterballen | 12 stuks, 300 g. | 3.49
 Luxe vissalade | 150 g | 1.89
 Brokkelkaas | 300 g | 3.49
+Winter IPA | 0.75 l | 3.99
 Fuet | 150 g | 2.49
 Pittige pepers | 250 g | 3.49
-Winter IPA | 0.75 l | 3.99
 Kruidenkaas | 200 g | 3.99
+Tapenade | 130 g | 1.99
 Bockbier | 330 ml | 0.99
 Quadrupel | 0.75 l | 3.99
 Pesto | 180 g | 1.99
 Balsamico- of wittewijnazijn | 500 ml | 2.69
-Tapenade | 130 g | 1.99
 Franse brie 60+ | 300 g | 2.99
 Blond | 0.75 l | 3.99
 Chocoladekerstfiguren | 8 stuks, 120 g | 1.99
@@ -1681,8 +1691,8 @@ Sneeuwman witte chocolade | 150 g | 1.99
 Truffels | 200 g | 2.99
 Chocoladekerstkransjes | 150 g | 2.69
 Winterkoeken | 315-369 g | 2.49
-Kransjesmix | 200 g | 1.29
 Chocoladekransjes met musket | 200 g | 1.69
+Kransjesmix | 200 g | 1.29
 Amandel kransjes | 200 g | 1.49
 Schuimkransjes | 200 g | 1.59
 Kerstcrèmekoekjes | 175 g | 1.99
@@ -1690,23 +1700,23 @@ Châteauneuf-du-Pape Laurent Brotte | 0.75 l | 14.99
 Barolo Cordana | 0.75 l | 11.99
 Zironda Amarone della Valpolicella | 0.75 l | 14.99
 Albariño Rias Baixas | 0.75 l | 8.99
+Champagne Brut Veuve Durand, Frankrijk | 0.75 l | 13.99
 Faustino Rioja Gran Reserva | 0.75 l | 9.99
 Botervlei Barrel Fermented Chardonnay | 0.75 l | 7.99
-Champagne Brut Veuve Durand | 0.75 l | 13.99
 Chablis Léonce Bocquet | 0.75 l | 12.99
 Valpolicella Ripasso | 0.75 l | 6.99
 Château La Grave Médoc | 0.75 l | 7.49
 La Forchetière Touraine | 0.75 l | 6.99
-Ballaturi Edizione Oro | 0.75 l | 7.99
-Grande Alberone Magnum | 1.5 l | 11.99
+Ballaturi Edizione Oro, Primitivo, Italië | 0.75 l | 7.99
 Crémant de Bordeaux Brut, Frankrijk | 0.75 l | 6.99
+Grande Alberone Magnum | 1.5 l | 11.99
 Naltros Cava Gran Reserva | 0.75 l | 7.99
-Maison Bersunre Côtes du Rhône | 0.75 l | 4.99
-Prosecco Spumante Extra Dry Gold | 0.75 l | 7.99
+Coppiere Prosecco extra dry, Italië | 0.75 l | 7.99
 Maynard's Port 10 jaar oud, Portugal | 0.75 l | 12.99
 Grande Alberone | 0.75 l | 6.99
-Delight sparkling alcoholvrij | 0.75 l | 3.79
-Gran Livenza Cava Brut piccolo | 0.2 l | 1.99
+Maison Bersunre Côtes du Rhône | 0.75 l | 4.99
+Delight sparkling alcoholvrij, Duitsland | 0.75 l | 3.79
+Gran Livenza Cava Brut piccolo, Spanje | 0.2 l | 1.99
 Hondensnacks | 170 g | 2.95
 Quickwash afwasmiddel | 350 ml | 2.95
 Hersluitbare diepvrieszakjes | 1 l | 1.45
@@ -1722,9 +1732,9 @@ Waspoeder kleur | 22 wasbeurten | 0.79
 Waspoeder wit | 22 wasbeurten | 1.07
 Goudse kaas mild jong 48+ plakken | inhoud: ca. 12 plakken, 250 g | 2.06
 Kaas 48+ | 300 g | 3.99
+Specilité des Vosges | 200 g | 2.99
 Brie 60+ | 200 g | 1.19
 Mosterdkaas stuk | 200 g | 2.99
-Specilité des Vosges | 200 g | 2.99
 Mozzarella geraspt | 250 g | 2.98
 Gorgonzola | 200 g | 2.45
 Burrata | 125 g | 1.95
@@ -1754,9 +1764,9 @@ Verse roombrie | 164 g | 1.99
 Parmigiano Reggiano | 125 g | 2.89
 Grana Padano | 150 g | 2.89
 Gerookte kipfilet | 150 g | 2.69
-Beenham of kipfilet flinterdun | 100 g | 1.75
-Schouderham | 150 g | 0.99
 Italiaanse antipasti-schotel | 100 g | 2.99
+Beenham of kipfilet flinterdun | 100 g | 1.75
+Schouderham | 150 g | 1.19
 Filet americain peper | 150 g | 2.09
 Mortadella | 150 g | 2.99
 Provençaalse of pittige kipfilet | 125 g | 2.29
@@ -1799,7 +1809,7 @@ Ardenner boterhamworst | 150 g | 1.59
 Magere rauwe ham | 150 g | 2.59
 Paté of cranberry paté | 150 g | 1.48
 Leverworst | 500 g | 1.25
-Gegrilde kipfilet met tuinkruiden | 150 g | 2.99
+Kipfilet met tuinkruiden | 150 g | 2.99
 Filet Americain | 150 g | 2.05
 Roasted kipfilet | 125 g | 2.24
 Runderrookvlees | 100 g | 2.75
@@ -1847,8 +1857,8 @@ Instant noodles kip | inhoud: 10 stuks, 600 g | 0.64
 Spicy Ramen Noodles | 138 g | 1.19
 Macaroni | 500 g | 0.49
 Tagliatelle of gnocchi | 600 g | 1.79
-Verse gevulde tortelloni | 400 g | 2.60
 High Protein pasta | 400 g | 1.69
+Verse gevulde tortelloni | 400 g | 2.60
 Penne | 500 g | 0.69
 Farfalle | 500 g | 1.28
 Penne volkoren | 500 g | 0.79
@@ -1878,7 +1888,6 @@ María biscuitjes | 4x200 g | 1.75
 Snoep | 300 g | 1.89
 Tumtum | 300 g | 1.75
 Jokertjes drop | 500 g | 1.98
-Kauwbonbons | 70 g | 0.99
 Jelly beans | 250 g | 1.73
 Pastilles | 75 g | 1.49
 Vegan panda's | 200 g | 1.29
@@ -1886,6 +1895,8 @@ Vegan uilen | 200 g | 1.29
 Pepermuntballen | 380 g | 2.19
 Pepermuntkussentjes | 380 g | 2.19
 Keelpastilles | 250 g | 0.99
+Suikervrije kauwgom | 50-75 stuks | 4.17
+Kauwbonbons | 70 g | 0.99
 Appelmoes | 710 g | 0.39
 Biologische spliterwten | 500 g | 1.99
 Kruiden aroma | 72 g | 1.29
@@ -1936,8 +1947,10 @@ Microsoft X-Box kaart | per stuk | 25.00
 Microsoft X-Box kaart | per stuk | 10.00
 Florentines | 150 g | 2.99
 Chocoladesticks | 3x32 g | 1.34
+Koekjesmix | 500 g | 3.99
 Délice collection | 200 g | 3.49
 Pure chocolade | 2x200 g | 3.69
+Chocoladechips | 125 g | 1.99
 Skyr | 1 kg | 2.85
 Ballaturi Pecorino-Pinot Grigio | 0.75 l | 6.49
 Boerenkool | 450 g | 0.99
@@ -1990,9 +2003,9 @@ Hummus | 200 g | 1.38
 Kaas-pesto dip | 100 g | 1.23
 Tapas roomkaasrolletjes | 100 g | 1.99
 Droge worst | 125 g | 2.69
+Kipspiesjes | 190 g | 3.49
 Parmaham gesneden | 80 g | 2.92
 Gran reserva of jamón serrano | 80-100 g | 2.49
-Kipspiesjes | 190 g | 3.49
 Truffelsalami met Parmezaanse kaas | 70 g | 2.99
 Fuet | 150 g | 2.19
 Grillworst | 250 g | 2.79
@@ -2014,7 +2027,7 @@ Braadworsten | inhoud: 5 stuks, 500 g | 3.59
 Schouderkarbonades gekruid | 450 g | 4.49
 Speklappen gekruid | inhoud: 4 stuks, 450 g | 4.35
 Gemarineerde biefstuk | inhoud: 2 stuks, 230 g | 5.49
-Hamburgers | inhoud: 8 stuks, 704 g | 5.99
+Hamburgers | 8 stuks, 704 g | 5.99
 Spareribs western style | ca. 750 g | 9.65
 Spareribs American style | ca. 750 g | 9.65
 Scharrelkipfiletspiezen saté | 300 g | 4.99
@@ -2026,22 +2039,22 @@ Chipolataworstjes | inhoud: 5 stuks, 300 g | 2.99
 Scharrelkipfiletsteaks Arizona | 375 g | 5.49
 Kipfilet | 500 g | 6.28
 Scharrelkipdijfilet | 800 g | 9.19
-Scharrelkipdijfiletblokjes | 300 g | 3.69
 Scharrel kippenbouten | inhoud: 2 stuks, 650 g | 3.89
+Scharrelkipdijfiletblokjes | 300 g | 3.69
 Scharrelkipkluifjes gemarineerd | 900 g | 6.20
 Scharrelkippenbouten | per kg | 5.69
-Scharrelkipfilet | 800 g | 9.19
 Scharrelkipbraadsticks | 800 g | 6.79
+Scharrelkipfilet | 800 g | 9.19
 kipfiletblokjes | 350 g | 5.66
 Kipreepjes | 150 g | 1.99
 Scharrelkipdijfilet | 400 g | 4.99
-Scharrelkipfilethaasjes | 300 g | 4.90
-Scharrelkipshoarma | 500 g | 5.99
-Scharrelkipschnitzels ham & kaas | inhoud: 2 stuks, 250 g | 3.39
 Scharrelkipkluifjes | 550 g | 3.99
+Scharrelkipfilethaasjes | 300 g | 4.90
 Scharrelkippenvleugels | 1 kg | 6.89
+Scharrelkipdrumsticks | 1 kg | 6.69
+Scharrelkipschnitzels ham & kaas | inhoud: 2 stuks, 250 g | 3.39
+Scharrelkipshoarma | 500 g | 5.99
 Krokante scharrelkipschnitzels | 220 g | 2.48
-Gemarineerde scharrelkipfilethaasjes | 400 g | 5.99
 Kipgyros | 400 g | 4.79
 Kipgehakt | 400 g | 4.99
 Gerookte scharrelkipfilet | ca. 150 g | 2.49
@@ -2050,8 +2063,8 @@ Scharrelkipburgers | inhoud: 2 stuks, 200 g | 2.79
 Scharrelkipfiletreepjes | 350 g | 4.99
 Scharrelkipdijfilet | 400 g | 4.89
 Gekruide scharrelkipdrumsticks | 1 kg | 6.69
+Gemarineerde scharrelkipfilethaasjes | 400 g | 5.99
 Scharrelkipfiletblokjes | 600 g | 7.89
-Scharrelkipdrumsticks | 1 kg | 6.69
 Scharrelkipfilethaasjes gepaneerd | 275 g | 4.11
 Scharrel kipfiletschnitzel Hongaarse stijl | 250 g | 4.11
 Kipschnitzel XXL | 250 g | 2.99
@@ -2061,20 +2074,20 @@ Sukadelappen | 500 g | 7.95
 Kogelbiefstuk | 2 stuks, 250 g | 5.99
 Black Angus diamantsteak | ca. 250 g | 22.99
 Mager rundergehakt | 500 g | 6.79
-Rundergehakt | 500 g | 5.39
 Half om half gehakt ongekruid | 300 g | 2.49
+Rundergehakt | 500 g | 5.39
 Rundvleeshamburgers | inhoud: 12 stuks, 900 g | 9.99
 Black Angus burgers | inhoud: 2 stuks, 260 g | 3.99
 Mager half-om-half gehakt | 1 kg | 8.95
-Gemengd gehakt gekruid | 500 g | 4.59
 Black Angus-chipolata's | 5 stuks, 300 g | 4.79
+Hamburgers | inhoud: 4 stuks, 400 g | 4.75
 Quarter pounders | 4 stuks, 500 g | 5.49
 Rundergehakt | 1 kg | 10.45
-Hamburgers | inhoud: 4 stuks, 400 g | 4.75
 Rundertartaar | inhoud: 2 stuks, 200 g | 3.25
-Extra mager rundergehakt | 300 g | 4.42
-Runder chipolata's | inhoud: 10 stuks, 300 g | 3.99
+Gemengd gehakt gekruid | 500 g | 4.59
+Runderchipolata’s | 10 stuks, 300 g | 3.99
 Soepballetjes | 250 g | 3.35
+Extra mager rundergehakt | 300 g | 4.42
 Hamburgers | 2 stuks, 200 g | 1.99
 Half-om-half gehakt | 500 g | 4.59
 Half-om-half gehakt | 300 g | 3.49
@@ -2082,15 +2095,16 @@ Rundersaucijzen | inhoud: 4 stuks, 400 g | 4.99
 Rundergehakt | 300 g | 4.25
 Varkenshaas | ca. 500 g | 6.00
 Shoarmareepjes | 900 g | 7.39
-Cordon bleu | inhoud: 2 stuks, 244 g | 2.20
 Schouderkarbonade | 700 g | 5.57
+Cordon bleu | inhoud: 2 stuks, 244 g | 2.20
 Verse hamlappen | inhoud: 4 stuks, 500 g | 4.99
 Speklappen | 5 stuks, 400 g | 4.31
-Gehaktballetjes | 400 g | 2.89
 Gemengd gehakt | 1 kg | 6.99
-Ribkarbonade | 560 g | 4.68
+Gehaktballetjes | 400 g | 2.89
 Gyros met paprika | 500 g | 4.99
+Ribkarbonade | 560 g | 4.68
 Varkensfiletlapjes | 5 stuks, 400 g | 4.47
+Slagersgehaktballen | 4 stuks, 600 g | 4.99
 Spekreepjes | 2x150 g | 3.39
 Hamblokjes | 300 g | 2.29
 Rundervinken | inhoud: 4 stuks, 400 g | 5.98
@@ -2102,7 +2116,6 @@ Gekruide varkenssaucijzen | inhoud: 10 stuks, 800 g | 5.99
 Slavinken | inhoud: 4 stuks, 400 g | 3.65
 Slagersknakworsten | 320 g | 2.99
 Gemarineerde filetlapjes tandoori | 375 g | 3.98
-Slagersgehaktballen | 4 stuks, 600 g | 4.99
 Gehaktschnitzels | inhoud: 4 stuks, 400 g | 3.59
 Schnitzels | 2 stuks, 300 g | 3.49
 Boomstammetjes | inhoud: 4 stuks, 400 g | 3.99
@@ -2113,9 +2126,9 @@ Verse worst | 500 g | 3.40
 Delight Merlot alcoholvrij | 0.75 l | 3.39
 Delight Sauvignon Blanc alcoholvrij | 0.75 l | 2.99
 Naltros Cava Brut | 0.75 l | 5.49
-Costellore Sparkling Pinot Grigio Blush | 0.75 l | 4.99
-Ballaturi Prosecco | 0.75 l | 6.99
-Prosecco Vino Frizzante | 0.75 l | 4.49
+Costellore Sparkling Pinot Grigio of Pinot Grigio Blush, Italië | 0.75 l | 4.99
+Ballaturi Prosecco, Italië | 0.75 l | 6.99
+Prosecco Vino Frizzante, Italië | 0.75 l | 4.49
 Primitivo Puglia | 0.75 l | 3.99
 Rioja Rivallana Crianza | 0.75 l | 4.99
 Primitivo Nero Di Troia | 0.75 l | 5.99
@@ -2124,16 +2137,16 @@ Muchas Manos | 0.75 l | 4.49
 El Árbol Reserva Carmenère | 0.75 l | 4.99
 Tempranillo | 0.75 l | 2.79
 Ballaturi Nero d'Avola | 0.75 l | 5.29
-Jean Giner Merlot Pays d'Oc | 0.75 l | 4.99
-Adega de Pegões rood | 0.75 l | 3.99
 Rode wijn soepel | 250 ml | 1.89
+Adega de Pegões rood | 0.75 l | 3.99
+Jean Giner Merlot Pays d'Oc | 0.75 l | 4.99
 Rode wijn krachtig | 250 ml | 1.89
+Esteban Tempranillo Syrah | 0.75 l | 4.99
 Cabernet Sauvignon | 0.75 l | 3.59
 Valgrande Tempranillo Cabernet Sauvignon | 3 l | 9.99
 Merlot bag-in-box | 3 l | 11.49
 Rode wijn soepel | 1 l | 3.19
 Negroamaro Puglia | 0.75 l | 3.99
-Esteban Tempranillo Syrah | 0.75 l | 4.99
 Forrest Hill Shiraz | 0.75 l | 3.49
 Alameda Merlot | 0.75 l | 3.29
 Alameda Merlot Carmenêre | 3 l | 11.49
@@ -2147,27 +2160,27 @@ Southern Creek Prestige Shiraz | 0.75 l | 4.99
 Cantolino Pinot Grigio Blush | 0.75 l | 3.99
 Bastide de la Chapelle Provence rosé | 0.75 l | 5.99
 Muchas Manos rosé | 0.75 l | 4.49
-Adega de Pegões rosé | 0.75 l | 3.99
 Les Pinèdes rosé | 0.75 l | 4.89
+Adega de Pegões rosé | 0.75 l | 3.99
 Charette Merlot rosé | 0.75 l | 3.99
 Esteban Cabernet Sauvignon rosé | 0.75 l | 4.99
 Rosé wijn fris | 1 l | 4.29
-Muchas Manos white | 0.75 l | 4.49
 La Capelude Viognier Grenache | 0.75 l | 4.99
 Crafted Chardonnay Viognier | 0.75 l | 3.99
+Muchas Manos white | 0.75 l | 4.49
 Adega de Pegões wit | 0.75 l | 3.99
 La Capelude Grande Réserve | 0.75 l | 4.99
-El Árbol Reserva Viognier | 0.75 l | 4.99
 Grüner Veltliner | 0.75 l | 4.39
+El Árbol Reserva Viognier | 0.75 l | 4.99
 Mario Collina Pinot Grigio delle Venezie | 0.75 l | 3.85
 Prädikatswein Spätslese | 0.75 l | 3.55
-Cantolino Sauvignon Blanc | 0.75 l | 3.99
 Jean Giner Chardonnay Pays d'Oc | 0.75 l | 4.99
+Cantolino Sauvignon Blanc | 0.75 l | 3.99
 Saam Chenin Blanc | 0.75 l | 5.99
 Jonkersdal Moscato | 0.75 l | 3.99
 Fontagnac Bordeaux Moelleux | 0.75 l | 3.99
 Droge witte wijn | 250 ml | 1.75
-Cantolino Pinot Grigio Bianco | 0.75 l | 3.99
+Riesling Hochgewächs | 0.75 l | 4.19
 Costellore Sparkling Pinot Grigio | 0.75 l | 4.99
 Hugo Frizzante | 0.75 l | 2.35
 Witte wijn vol | 1 l | 4.29
@@ -2175,11 +2188,11 @@ Southern Creek Prestige Chardonnay | 0.75 l | 4.99
 Liebfraumilch Rheinhessen | 1 l | 2.59
 Kiwi Trail Sauvignon Blanc | 0.75 l | 5.99
 Witte wijn fris | 1 l | 4.29
-Riesling Hochgewächs | 0.75 l | 4.19
 Witte wijn halfzoet | 1 l | 4.39
 Chardonnay bag-in-box | 3 l | 12.39
 Valgrande Sauvignon Blanc | 3 l | 9.99
 Pinot Grigio bag-in-box | 3 l | 11.29
+Cantolino Pinot Grigio Bianco | 0.75 l | 3.99
 Ballaturi Tre Uve | 0.75 l | 5.29
 Merlot Pays d'Oc | 0.75 l | 3.99
 Sauvignon Blanc bag-in-box | 3 l | 11.49

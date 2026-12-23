@@ -1,37 +1,24 @@
-75e35fda|fout|bruschette (snack) is geen knoflook
-fff22a00|fout|gepelde tomaten in blik bij verse tomaten
-19d7fe12|fout|gepelde tomaten in blik bij verse tomaten
-12cbef95|fout|desembrood pompoen is geen pompoen
-20d10020|fout|pers-sinaasappels zijn geen appels
-90e06382|fout|gevulde aardappels zijn geen appels
-7701a571|fout|gedroogde fruitschijfjes zijn geen sinaasappels
-28b54597|fout|koekjes met aardbeismaak zijn geen aardbeien
-31498aa4|fout|roomkaasbal mango is geen mango
-8e5e945f|fout|appel-mangosap is geen mango
-9ccc7c9e|fout|kiwi-drankje/shot is geen kiwi
-9388d831|fout|roasted kipfilet is beleg, geen vers vlees
-afae35a5|fout|versgesneden kipfilet is beleg, geen vers vlees
-00f63be8|fout|mini broodjes hamburger zijn een snack
-5713a7e0|fout|ovenschotel is een gerecht, geen varkenshaas
-d9887591|fout|prijs onzin (1.199,00 gelezen als 1,19)
-0a79441f|fout|mini-pizza's met salami zijn geen salami
-200ff6cf|fout|mini-pizza's met mozzarella zijn geen mozzarella
-b8b8c404|fout|ovenschotel pangasius is geen mozzarella
-4605f756|fout|hamrolletje is geen roomkaas
-0bfb7596|fout|party crackers (knalbonbons) zijn geen crackers
-37b300bf|fout|meringuerol is geen amandelen
-45a5c4ae|fout|tulband (cake) is geen kaneel
-5380269a|fout|cronuts zijn geen kaneel
-bd52e9f9|fout|rosbief is geen peper
-4d25cb78|fout|pittige pepers (groente) zijn geen zwarte peper
-1569667b|fout|sinaasappelsap bij appelsap
-a0e78a14|fout|sinaasappelsap bij appelsap
-ebca80c9|fout|sinaasappelsap bij appelsap
-56ca9dcf|fout|Bacardi-cola is alcohol
-1be7ef6d|fout|Bacardi-cola is alcohol
-738b174c|fout|kokoswater is geen flessenwater
-79160392|fout|frisdrank (Rivella/7-UP) is geen water
-a6bb4435|fout|feestgebak bij de koffie is geen koffie
-92788d6c|fout|vochtig toiletpapier is ander product
-a26d19bb|fout|ananasstukken zijn geen biefstuk
-27f00f32|fout|komijnekaas is geen komijn
+6be5bedd|fout|quiche met broccoli is geen broccoli
+a8041df1|fout|Mutti kerstomaten in blik bij verse tomaten
+f016ba08|fout|gemarineerde tomaten (tapas) zijn geen verse tomaten
+3a48d2c2|fout|ovenschotel is geen sperziebonen
+d8e4bb0d|fout|roomkaas met gember is geen gember
+68e03ca0|fout|kinderchampagne appel-aardbei is geen appels
+aed93a98|fout|appelsap bij appels
+6de1e96f|fout|vruchtensap bij sinaasappels
+063d1d20|fout|smoothie bij aardbeien
+666b40c8|fout|chocoladedruiven zijn snoep, geen druiven
+d1c796a0|fout|sap sinaasappel-mango bij mango
+51c033bc|fout|vruchtensap bij mango
+06f1e582|fout|sap sinaasappel-kiwi bij kiwi
+f30cbc00|fout|ovengebakken kipfilet is vleeswaren, geen vers vlees
+942629b2|fout|vegetarisch rulgehakt bij gehakt
+7272a197|fout|pinsa salami is een gerecht, geen salami
+c9e0e929|fout|party crackers (knalbonbons) zijn non-food, geen crackers
+1d073324|fout|tortilla's/chips bij blik mais
+b40f3aab|fout|kaasblokjes mosterd zijn geen mosterd
+2b1c2b76|fout|kaneelsuiker bij kristalsuiker
+46ff61d0|fout|kaasblokjes komijn zijn geen komijn
+0a785294|fout|kaasblokjes tomaat-basilicum zijn geen verse basilicum
+f2737e61|fout|sinaasappelsap bij appelsap
+5a946ae6|fout|speculaasbrokken bij chilivlokken
